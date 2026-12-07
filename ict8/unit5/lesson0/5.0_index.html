@@ -1,0 +1,110 @@
+<!-- ICT 8 • Unit 5 • 5.0 Set Up Your Computer -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ICT 8 • 5.0 Set Up Your Computer</title>
+    <link rel="stylesheet" href="/common/css/base.css">
+    <script src="/common/js/nav_data.js" defer></script>
+    <script src="/common/js/utils.js" defer></script>
+    <script src="/common/js/inject_partials.js" defer></script>
+    <script src="/common/js/nav_systems.js" defer></script>
+    <script src="/common/js/main.js" defer></script>
+  </head>
+
+  <body data-course="ict8">
+    <header id="site-header" data-partial="/common/partials/header.html"></header>
+
+    <div class="page-wrap">
+      <aside id="sidebar" aria-label="Course navigation"></aside>
+
+      <main id="content" role="main" data-page-title="ICT 8 • Unit 5 • Lesson 0">
+
+        <section class="card">
+          <h1>5.0 &mdash; Set Up Your Computer</h1>
+          <p>Before you start, you'll install Python and Visual Studio Code (VS Code), and create one <strong>Coding</strong> folder. You only need to do this once. Everything you make in this unit goes in that folder.</p>
+        </section>
+
+        <section class="card">
+          <h2>1) Install Python</h2>
+          <ol>
+            <li>Go to <strong>python.org</strong>, open the Downloads page, and download the latest Python 3 installer for your computer.</li>
+            <li>Run the installer. On the first screen, tick <strong>&ldquo;Add python.exe to PATH&rdquo;</strong> before you click <strong>Install Now</strong>.</li>
+            <li>When it finishes, close and reopen any open windows.</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>2) Install VS Code and its extensions</h2>
+          <ol>
+            <li>If you don't have VS Code, download <strong>Visual Studio Code</strong> from code.visualstudio.com and install it.</li>
+            <li>Open VS Code. Click the <strong>Extensions</strong> icon on the left side (it looks like four squares).</li>
+            <li>Search for <strong>Python</strong>. Choose the one published by <strong>Microsoft</strong>, and click <strong>Install</strong>.</li>
+            <li>Search for <strong>Jupyter</strong>. Choose the one published by <strong>Microsoft</strong>, and click <strong>Install</strong>.</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>3) Create your Coding folder</h2>
+          <ol>
+            <li>In your Documents folder, create a new folder called <strong>ICT8</strong>, then create a folder inside it called <strong>Coding</strong>.</li>
+            <li>Save every lesson file and your project files in <strong>Coding</strong>.</li>
+            <li>In VS Code, choose <strong>File &rarr; Open Folder</strong>, select <strong>Coding</strong>, and click <strong>Select Folder</strong>.</li>
+          </ol>
+          <p class="muted">Do this once at the start of the unit. Keep the same folder for the whole unit.</p>
+        </section>
+
+        <section class="card">
+          <h2>4) Kernels: set up automatically</h2>
+          <p>A <strong>kernel</strong> is the part of VS Code that runs your Python code. <strong>You don't need to install a kernel by hand.</strong></p>
+          <ul>
+            <li>The first time you press <strong>play</strong> on a code cell, VS Code sets up the kernel for you. This can take a minute.</li>
+            <li>Wait for it to finish before you run anything else.</li>
+            <li>If you see <strong>Select Kernel</strong> at the top right of the notebook, click it and choose <strong>Python 3</strong>.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>5) Test it</h2>
+          <p>Download any lesson notebook, open it in VS Code, click <strong>+ Code</strong> above the first cell, paste in the line below, and press <strong>Shift + Enter</strong> (or the play button).</p>
+          <pre><code>print(&quot;It works!&quot;)</code></pre>
+          <p>If <code>It works!</code> appears under the cell, you're ready for Lesson 5.1.</p>
+        </section>
+
+        <section class="card">
+          <h2>Troubleshooting</h2>
+          <table class="content-table">
+            <thead><tr><th>Problem</th><th>What to try</th></tr></thead>
+            <tbody>
+              <tr><td>VS Code shows an older Python version than the one you installed</td><td>Press <strong>Ctrl + Shift + P</strong>, type <strong>Python: Select Interpreter</strong>, and choose the newest Python 3 in the list.</td></tr>
+              <tr><td>The play button does nothing</td><td>Click <strong>Select Kernel</strong>, choose <strong>Python 3</strong>, and run the cell again.</td></tr>
+              <tr><td>The kernel is still starting after several minutes</td><td>Click <strong>Restart</strong> at the top of the notebook, then run the cell again.</td></tr>
+              <tr><td>An error mentions a missing module or a version problem</td><td>Check the spelling of the line. Then see the note at the bottom of this page, or ask your teacher.</td></tr>
+            </tbody>
+          </table>
+          <p class="muted">Still stuck? Copy the error message exactly, and bring it to your teacher.</p>
+        </section>
+
+        <section class="card">
+          <h2>Next</h2>
+          <p>Go to <a href="/ict8/unit5/lesson1/5.1_index.html">5.1 Hello, Python!</a></p>
+        </section>
+      </main>
+
+      <aside id="right-rail" aria-label="Resources">
+        <div class="card"><strong>You'll need</strong>
+          <ul class="list-tight">
+            <li>Visual Studio Code</li>
+            <li>The Python extension (Microsoft)</li>
+            <li>The Jupyter extension (Microsoft)</li>
+            <li>Your lesson folder</li>
+          </ul>
+        </div>
+        <div class="card"><a href="/ict8/unit5/index.html">&larr; Back to Unit 5</a></div>
+
+      </aside>
+    </div>
+
+    <footer id="site-footer" data-partial="/common/partials/footer.html"></footer>
+  </body>
+</html>

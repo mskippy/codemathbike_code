@@ -1,0 +1,226 @@
+<!-- ICT 8 • Unit 5 • 5.5 Unit Project -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ICT 8 • 5.5 Unit Project: Treasure Hunt</title>
+    <link rel="stylesheet" href="/common/css/base.css">
+    <script src="/common/js/nav_data.js" defer></script>
+    <script src="/common/js/utils.js" defer></script>
+    <script src="/common/js/inject_partials.js" defer></script>
+    <script src="/common/js/nav_systems.js" defer></script>
+    <script src="/common/js/main.js" defer></script>
+  </head>
+
+  <body data-course="ict8">
+    <header id="site-header" data-partial="/common/partials/header.html"></header>
+
+    <div class="page-wrap">
+      <aside id="sidebar" aria-label="Course navigation"></aside>
+
+      <main id="content" role="main" data-page-title="ICT 8 • Unit 5 • Lesson 5">
+
+        <section class="card">
+          <h1>5.5 &mdash; Unit Project: Treasure Hunt</h1>
+          <p>Combine everything from this unit into one small game. A turtle explorer moves around a map with the arrow keys, collects three gold coins, and wins when all three are found.</p>
+          <p>You'll build the game yourself, in a Python file you create in your <strong>Coding</strong> folder. Work through the steps on this page in order. Run your program after each milestone before you move on.</p>
+        </section>
+
+        <section class="card">
+          <h2>Your Game Must Include</h2>
+          <ul class="list-tight">
+            <li>A turtle that moves with the <strong>arrow keys</strong></li>
+            <li>A <strong>border</strong> drawn with a <strong>loop</strong></li>
+            <li>A <strong>wall check</strong> that stops the explorer at the edge (an <code>if</code>)</li>
+            <li><strong>Three coins</strong>, with a <strong>score</strong> that goes up by 10 for each one</li>
+            <li>A <strong>move counter</strong> on the screen</li>
+            <li>A <strong>win message</strong> when all three coins are collected</li>
+            <li>At least <strong>two <code>def</code>s</strong>, one of which changes the score</li>
+            <li>A <strong>test log</strong> with at least three tests</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Step 1: Create Your Planning File</h2>
+          <ol>
+            <li>In VS Code, choose <strong>File &rarr; New File</strong>, and save it as <code>Project_Planning.md</code> in your <strong>Coding</strong> folder.</li>
+            <li>Paste in the template below. Fill it in as you go.</li>
+            <li>To see how the file looks when it's formatted, press <strong>Ctrl + Shift + V</strong>.</li>
+          </ol>
+          <pre><code># Treasure Hunt: Project Planning
+
+## Define
+- My game is about:
+- The player&#x27;s goal is:
+
+## Ideate
+- Features I will build:
+- Level-up feature I might add:
+
+## Plan
+- Order I will build the milestones in:
+- What might be hard:
+
+## Build log
+- Milestone 1 done:
+- Milestone 2 done:
+- Milestone 3 done:
+- Milestone 4 done:
+- Milestone 5 done:
+
+## Test log
+| Test | What I did | What I expected | What happened | Fixed? |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+
+## Reflection
+(Your culminating reflection goes here. See the end of this page.)
+</code></pre>
+        </section>
+
+        <section class="card">
+          <h2>Step 2: Create Your Game File</h2>
+          <ol>
+            <li>In VS Code, choose <strong>File &rarr; New File</strong>, and save it as <code>treasure_hunt.py</code> in your <strong>Coding</strong> folder.</li>
+            <li>Type the first lines below. Every milestone goes in this file, one after another.</li>
+          </ol>
+          <pre><code>import turtle
+
+turtle.clearscreen()
+screen = turtle.Screen()
+</code></pre>
+          <h3>How to run your game</h3>
+          <ul>
+            <li>Click the <strong>play</strong> button at the top right, or right-click the file and choose <strong>Run Python File</strong>.</li>
+            <li>A turtle window opens. <strong>Click the window</strong> before you press an arrow key.</li>
+            <li>The window stays open until you close it.</li>
+          </ul>
+          <p>Keep this line at the <strong>very bottom</strong> of your file. It keeps the window open and listening for key presses:</p>
+          <pre><code>turtle.done()</code></pre>
+        </section>
+
+        <section class="card">
+          <h2>Helpful Commands</h2>
+          <div class="table-wrap">
+            <table class="content-table">
+              <thead><tr><th>Command</th><th>What it does</th></tr></thead>
+              <tbody>
+                <tr><td><code>player.forward(40)</code></td><td>Moves the turtle 40 steps in the direction it's facing</td></tr>
+                <tr><td><code>player.setheading(90)</code></td><td>Turns the turtle: 0 is right, 90 is up, 180 is left, 270 is down</td></tr>
+                <tr><td><code>player.goto(x, y)</code></td><td>Moves the turtle to a spot on the screen</td></tr>
+                <tr><td><code>player.xcor()</code> and <code>player.ycor()</code></td><td>Give the turtle's current x and y position</td></tr>
+                <tr><td><code>player.setx(200)</code></td><td>Moves the turtle to x = 200 and keeps its y the same</td></tr>
+                <tr><td><code>player.distance(coin1)</code></td><td>How far the turtle is from another turtle</td></tr>
+                <tr><td><code>coin1.isvisible()</code></td><td><code>True</code> if the turtle is showing on the screen</td></tr>
+                <tr><td><code>coin1.hideturtle()</code></td><td>Hides the turtle</td></tr>
+                <tr><td><code>score_pen.write("Score: 10")</code></td><td>Writes text on the screen at the turtle's position</td></tr>
+                <tr><td><code>score_pen.clear()</code></td><td>Clears what the turtle has written or drawn</td></tr>
+                <tr><td><code>global score</code></td><td>Lets a <code>def</code> change a variable from outside it. Put it at the start of the <code>def</code></td></tr>
+                <tr><td><code>and</code></td><td>Joins two checks. Both must be true, for example <code>if x &gt; 0 and y &gt; 0:</code></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Step 3: Build in Milestones</h2>
+          <p>Run the file after each milestone. Check that it works before you move on.</p>
+
+          <h3>Milestone 1: The border and the explorer</h3>
+          <ol>
+            <li>Create a turtle called <code>border_pen</code> with <code>turtle.Turtle()</code>. Set its speed with <code>border_pen.speed(0)</code>.</li>
+            <li>Move the border pen to the bottom-left corner: <code>penup()</code>, then <code>goto(-200, -200)</code>, then <code>pendown()</code>.</li>
+            <li>Write a <code>for</code> loop with <code>range(4)</code>, using the variable name <code>side</code>.</li>
+            <li>Inside the loop, move <code>forward(400)</code>, then turn <code>left(90)</code>.</li>
+            <li>Create a turtle called <code>player</code>. Set its shape to <code>"turtle"</code> and lift its pen with <code>penup()</code>.</li>
+            <li>Run the file. You should see a square border with the explorer in the middle.</li>
+          </ol>
+
+          <h3>Milestone 2: Arrow-key movement</h3>
+          <ol>
+            <li>Create the variables <code>score</code> and <code>moves</code>, both set to 0.</li>
+            <li>Write a <code>def</code> called <code>move_up</code>. Inside it, set the heading to 90, then move forward 40.</li>
+            <li>Write <code>move_down</code>, <code>move_left</code> and <code>move_right</code> in the same way, using headings 270, 180 and 0.</li>
+            <li>Write a <code>def</code> called <code>after_move</code>. Inside it, write <code>global moves</code>, then add 1 to <code>moves</code>.</li>
+            <li>Link the keys: <code>screen.listen()</code>, then <code>screen.onkey(move_up, "Up")</code>, and the same for Down, Left and Right.</li>
+            <li>Run the file. Click the window and test each arrow key.</li>
+          </ol>
+
+          <h3>Milestone 3: Walls and coins</h3>
+          <ol>
+            <li><strong>Walls:</strong> inside <code>after_move</code>, add four checks. For example, <code>if player.xcor() &gt; 200:</code> then <code>player.setx(200)</code>. Do the same for the other three walls, using <code>sety()</code> for the top and bottom.</li>
+            <li><strong>Coins:</strong> create three turtles called <code>coin1</code>, <code>coin2</code> and <code>coin3</code>. Give each one a <code>"circle"</code> shape, the colour <code>"gold"</code>, lift its pen, and move it: coin1 to (120, 80), coin2 to (-160, -80), coin3 to (40, -160).</li>
+            <li>Write a <code>def</code> called <code>check_coins</code>. Start it with <code>global score</code>.</li>
+            <li>Inside it, write an <code>if</code> for each coin, for example <code>if coin1.isvisible() and player.distance(coin1) &lt; 20:</code>. Hide the coin, then add 10 to <code>score</code>.</li>
+            <li>Call <code>check_coins()</code> from inside <code>after_move</code>, after the wall checks.</li>
+            <li>Run the file and walk onto each coin. Does the score go up by 10, and does each coin count only once?</li>
+          </ol>
+
+          <h3>Milestone 4: Score, moves and the win message</h3>
+          <ol>
+            <li>Create a turtle called <code>score_pen</code>. Hide it, lift its pen, and move it to the top left with <code>goto(-200, 220)</code>.</li>
+            <li>Write a <code>def</code> called <code>show_score</code>. Clear the old text, then write <code>f"Score: {score}   Moves: {moves}"</code>.</li>
+            <li>Write a <code>def</code> called <code>check_win</code>. Use an <code>if</code> to check whether <code>score == 30</code>. If it is, move <code>score_pen</code> to the middle and write <code>"You found all the treasure!"</code>.</li>
+            <li>At the end of <code>after_move</code>, call <code>show_score()</code> and <code>check_win()</code>.</li>
+            <li>Play a full game. Collect all three coins and check the win message.</li>
+          </ol>
+
+          <h3>Milestone 5: Finish and test</h3>
+          <ol>
+            <li>Play the whole game from start to finish.</li>
+            <li>Hit each wall on purpose. Does the explorer stop at the edge?</li>
+            <li>Read your code. Are your variable and def names clear to someone else?</li>
+            <li>Fill in the test log in your <code>Project_Planning.md</code> file, with at least three tests.</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Level Up (Optional)</h2>
+          <ul>
+            <li><strong>A second map:</strong> add a new border and move the coins.</li>
+            <li><strong>A move limit:</strong> the explorer has 20 moves, then the game ends.</li>
+            <li><strong>A bonus coin:</strong> add a fourth coin worth 20 points.</li>
+            <li><strong>Your own idea:</strong> plan it in your planning file, then build it.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Hand In</h2>
+          <ul>
+            <li><code>treasure_hunt.py</code>, your finished game</li>
+            <li><code>Project_Planning.md</code>, with the planning, build log, test log and reflection filled in</li>
+          </ul>
+          <p>Submit both files through Teams.</p>
+        </section>
+
+        <section class="card">
+          <h2>Culminating Reflection: Unit 5</h2>
+          <p>Write a short reflection of a few paragraphs about the whole unit, at the bottom of <code>Project_Planning.md</code> under <strong>Reflection</strong>. Answer these questions:</p>
+          <ol>
+            <li>Which part of the project was the hardest, and what did you do to solve it?</li>
+            <li>Which lesson helped you most, and why?</li>
+            <li>What did your classmate find hard to understand or do when they played your game, and what did you change because of it?</li>
+            <li>What would you like to learn next in Python?</li>
+          </ol>
+        </section>
+      </main>
+
+      <aside id="right-rail" aria-label="Resources">
+        <div class="card"><strong>This unit</strong><br>Deliverable: Treasure Hunt notebook, test log and culminating reflection</div>
+        <div class="card"><strong>Before you hand in</strong>
+          <ul class="list-tight">
+            <li>All boxes in the checklist are ticked</li>
+            <li>Your game runs from start to finish</li>
+            <li>Three tests are recorded</li>
+          </ul>
+        </div>
+        <div class="card"><a href="/ict8/unit5/index.html">&larr; Back to Unit 5</a></div>
+
+      </aside>
+    </div>
+
+    <footer id="site-footer" data-partial="/common/partials/footer.html"></footer>
+  </body>
+</html>
