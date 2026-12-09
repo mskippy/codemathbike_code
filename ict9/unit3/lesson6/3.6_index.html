@@ -96,16 +96,15 @@
             <li><strong>Extract and test locally.</strong>
               <ul>
                 <li>Right-click the ZIP file → "Extract All"</li>
-                <li>Open the extracted folder and find <code>index.html</code></li>
-                <li>Double-click <code>index.html</code> to open it in your browser (or drag it into Chrome)</li>
-                <li>Play the game. Does it work exactly like the preview in GDevelop?</li>
+                <li>Keep this extracted folder. You'll copy it into your portfolio in Task 3.</li>
+                <li>Don't double-click <code>index.html</code> to test. Exported games often won't run from a file on your computer. You'll test the game on your live site in Task 3.</li>
               </ul>
               <p style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-size: 0.9rem;"><strong>Common issue:</strong> The game doesn't load or runs slowly. Try: (1) wait 5–10 seconds for assets to load, (2) check your browser's console for errors (F12 → Console tab), (3) try a different browser.</p>
             </li>
 
-            <li><strong>Organize the files.</strong> You should have a folder structure like:
+            <li><strong>Organize the files.</strong> Your export folder should look like this. You'll rename it to <code>game</code> in Task 3:
               <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
-                tower_escape/<br>
+                game_export/<br>
                 ├── index.html<br>
                 ├── game.js<br>
                 ├── assets/<br>
@@ -113,11 +112,11 @@
                 │   └── audio/<br>
                 └── (other GDevelop-generated files)<br>
               </div>
-              <p><span class="checkpoint">🟢 Your game is playable as a web build locally. Ready to upload to GitHub.</span></p>
+              <p><span class="checkpoint">🟢 Your game is exported and extracted. Ready for Task 3.</span></p>
             </li>
           </ol>
 
-          <p><strong>Checkpoint:</strong> Game exports as HTML5. Plays correctly when opened locally in a browser.</p>
+          <p><strong>Checkpoint:</strong> Game exports as HTML5, and the extracted folder has <code>index.html</code> plus all the game files.</p>
         </div>
 
         <!-- 3.6.3: Task 2 — Create a Project Page -->
@@ -135,17 +134,19 @@
                 <li><strong>Gameplay screenshots:</strong> 3–5 images showing different moments (intro, action, UI, story, victory)</li>
                 <li><strong>Embedded trailer:</strong> Your 30–60 second video from Lesson 3.5, playable right on the page</li>
                 <li><strong>Game embed:</strong> The playable game itself in an iframe, so visitors can try it without leaving the page</li>
-                <li><strong>Download link:</strong> A link to download the full game as a ZIP (optional, but nice for sharing)</li>
+                <li><strong>Download link:</strong> A link to download the full game as a ZIP (optional, but nice for sharing). To use it, zip your <code>game</code> folder as <code>game.zip</code> and put it in your project folder.</li>
                 <li><strong>Back to portfolio:</strong> A link back to your main portfolio page</li>
               </ul>
             </li>
 
             <li><strong>Create the HTML file.</strong> In your <code>username.github.io</code> repo, create a new folder and file:
               <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
-                username.github.io/<br>
+                username.github.io-main/<br>
                 └── projects/<br>
                     └── tower_escape/<br>
-                        └── index.html
+                        ├── index.html<br>
+                        ├── hero.jpg<br>
+                        └── game/ (your GDevelop export, renamed)
               </div>
             </li>
 
@@ -182,8 +183,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Trailer&lt;/h2&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;iframe width="100%" height="400" src="https://www.youtube.com/embed/VIDEO_ID" title="Tower Escape Trailer"&gt;&lt;/iframe&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Play Now&lt;/h2&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;iframe class="game-embed" src="./tower_escape/" title="Tower Escape Game"&gt;&lt;/iframe&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;&lt;a href="https://github.com/username/tower_escape/archive/main.zip" download&gt;Download Game (ZIP)&lt;/a&gt;&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;iframe class="game-embed" src="./game/" title="Tower Escape Game"&gt;&lt;/iframe&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;&lt;a href="./game.zip" download&gt;Download Game (ZIP)&lt;/a&gt;&lt;/p&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;&lt;a href="../"&gt;← Back to Portfolio&lt;/a&gt;&lt;/p&gt;<br>
 &nbsp;&nbsp;&lt;/div&gt;<br>
 &lt;/body&gt;<br>
@@ -215,60 +216,79 @@
               </ul>
             </li>
 
-            <li><strong>Test locally.</strong> On your computer, open the <code>index.html</code> file in a browser. Check:
+            <li><strong>Proofread.</strong> Read your page in VS Code and check:
               <ul>
-                <li>All images load correctly</li>
-                <li>The game embed loads (it will show the game in an iframe)</li>
-                <li>The trailer plays</li>
-                <li>All links work</li>
+                <li>Each image file name matches its image tag exactly, including capital letters</li>
+                <li>The game iframe points to <code>./game/</code></li>
+                <li>The trailer link or video file name is correct</li>
+                <li>Every link points to the right place</li>
               </ul>
-              <p><span class="checkpoint">🟢 Project page is complete and tested locally.</span></p>
+              <p><span class="checkpoint">🟢 Project page is written and images are named correctly.</span></p>
             </li>
           </ol>
 
-          <p><strong>Checkpoint:</strong> Project page is written, images added, and playable locally.</p>
+          <p><strong>Checkpoint:</strong> Project page is written and images are added. The live test is in Task 3.</p>
         </div>
 
         <!-- 3.6.4: Task 3 — Publish to GitHub & Test -->
         <div class="card">
-          <h2>Task 3: Publish to GitHub & Test 🟢</h2>
-          <p><strong>Goal:</strong> Push your files to GitHub and verify the game is playable on a live URL.</p>
+          <h2>Task 3: Upload to GitHub & Test 🟢</h2>
+          <p><strong>Goal:</strong> Upload your project to GitHub and check the game on a live URL.</p>
           <p><em>Duration: 1–2 class periods</em></p>
 
           <ol>
-            <li><strong>Add files to your GitHub repo.</strong> Using GitHub Desktop or the command line:
+            <li><strong>Download your current site from GitHub.</strong> Don't use any copies of your site from Unit 2. They are out of date.
               <ul>
-                <li>Copy your project folder (with <code>index.html</code>, images, game files) into your <code>username.github.io</code> local repo</li>
-                <li>Example folder structure:
-                  <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
-                    username.github.io/<br>
-                    ├── index.html (your main portfolio page)<br>
-                    ├── about.html<br>
-                    ├── projects/<br>
-                    │   └── tower_escape/<br>
-                    │       ├── index.html (project page)<br>
-                    │       ├── hero.jpg<br>
-                    │       ├── screenshots/<br>
-                    │       └── game/ (or tower_escape/) — the GDevelop export folder<br>
-                  </div>
-                </li>
+                <li>Go to github.com and open your repo, <code>username.github.io</code></li>
+                <li>Click the green <strong>Code</strong> button, then <strong>Download ZIP</strong></li>
               </ul>
             </li>
 
-            <li><strong>Commit to GitHub.</strong> In GitHub Desktop or terminal:
+            <li><strong>Extract and save to your H: drive.</strong>
               <ul>
-                <li>Add a commit message like <code>Ship: Add Tower Escape game project page</code></li>
-                <li>Commit to your <code>main</code> branch</li>
-                <li>Push to origin (GitHub)</li>
+                <li>Right-click the ZIP in Downloads and choose <strong>Extract All</strong></li>
+                <li>Move the <code>username.github.io-main</code> folder to your H: drive (for example, <code>H:\ICT 9\username.github.io-main</code>). Don't leave it in Downloads.</li>
               </ul>
             </li>
 
-            <li><strong>Wait for GitHub Pages to build.</strong>
+            <li><strong>Open that folder in VS Code.</strong> Go to <strong>File → Open Folder</strong> and choose <code>username.github.io-main</code> on H:. Work only in this folder from now on. It's the copy you will upload to GitHub.</li>
+
+            <li><strong>Make your project folder.</strong> Inside <code>username.github.io-main</code>, open the <code>projects</code> folder (create it if it isn't there). Create a folder for your game using lowercase letters, numbers, and underscores only, for example <code>tower_escape</code>. Copy your project page <code>index.html</code>, <code>hero.jpg</code>, and your screenshots into it.</li>
+
+            <li><strong>Add your game files as <code>game</code>.</strong> Copy the export folder from Task 1 into your project folder and rename it to <code>game</code>. The game's own <code>index.html</code> goes inside <code>game/</code>, so the layout is:
+              <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
+                username.github.io-main/<br>
+                ├── index.html (your portfolio home page)<br>
+                └── projects/<br>
+                    └── tower_escape/<br>
+                        ├── index.html (your project page)<br>
+                        ├── hero.jpg<br>
+                        └── game/<br>
+                            └── index.html (the game itself)<br>
+              </div>
+            </li>
+
+            <li><strong>Add your game to your home page.</strong> Open the <code>index.html</code> in the top folder (<code>username.github.io-main</code>), not the one in your project folder. Add a card for your game in your Projects section, like this:
+              <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
+&lt;a href="/projects/tower_escape/"&gt;<br>
+&nbsp;&nbsp;&lt;h3&gt;Tower Escape&lt;/h3&gt;<br>
+&nbsp;&nbsp;&lt;img src="/projects/tower_escape/hero.jpg" alt="Game poster"&gt;<br>
+&nbsp;&nbsp;&lt;p&gt;A platformer where you race the clock to escape a crumbling tower.&lt;/p&gt;<br>
+&lt;/a&gt;
+              </div>
+            </li>
+
+            <li><strong>Upload everything in one commit.</strong>
               <ul>
-                <li>GitHub automatically rebuilds your site when you push changes (takes 30 seconds–2 minutes)</li>
-                <li>Go to your GitHub repo → Settings → Pages and check the status: "Your site is live at https://username.github.io"</li>
+                <li>Go to your repo on github.com and click <strong>Add file</strong>, then <strong>Upload files</strong>. Chrome or Edge works best.</li>
+                <li>Drag your <code>projects</code> folder and your top-level <code>index.html</code> into the box. GitHub keeps the folder structure.</li>
+                <li>Under <strong>Commit changes</strong>, type <code>Ship: add tower_escape project page</code></li>
+                <li>Choose <strong>Commit directly to the main branch</strong>, then click <strong>Commit changes</strong></li>
+                <li>GitHub accepts up to 100 files per upload. If your export has more, ask your teacher how to split the upload.</li>
+                <li>Wait 1–2 minutes for GitHub Pages to update.</li>
               </ul>
             </li>
+
 
             <li><strong>Test the live URLs.</strong>
               <ul>
@@ -309,15 +329,6 @@
               <p><span class="checkpoint">🟢 Game is live and playable on a different computer. Ship complete.</span></p>
             </li>
 
-            <li><strong>Add to the main portfolio.</strong> Update your main portfolio page (<code>username.github.io/index.html</code> or a projects page) to include a link/card for your new game. Example:
-              <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
-&lt;a href="/projects/tower_escape/"&gt;<br>
-&nbsp;&nbsp;&lt;h3&gt;Tower Escape&lt;/h3&gt;<br>
-&nbsp;&nbsp;&lt;img src="/projects/tower_escape/hero.jpg" alt="Game poster"&gt;<br>
-&nbsp;&nbsp;&lt;p&gt;A platformer where you race the clock to escape a crumbling tower.&lt;/p&gt;<br>
-&lt;/a&gt;
-              </div>
-            </li>
           </ol>
 
           <p><strong>Checkpoint:</strong> Game is live at your public URL. Playable from another device. Added to your portfolio.</p>
@@ -335,8 +346,11 @@
         </div>
 
         <!-- 3.6.6: Black Menu — Extensions -->
-        <details class="card">
-          <summary><h2>Black Menu: Extensions</h2></summary>
+        <details class="card" open>
+          <summary style="cursor: pointer;">
+            <h2 style="display: inline;">Black Menu: Extensions</h2>
+            <span style="display: inline-block; margin-left: 0.75rem; padding: 0.2rem 0.6rem; border: 1px solid #666; border-radius: 4px; font-size: 0.85rem; background: #f5f5f5;">Click to show or hide ▾</span>
+          </summary>
           <ul>
             <li><strong>Leaderboard or achievement display.</strong> If your game tracks scores or achievements (Lesson 3.3 Blue), display a live leaderboard on the project page using JavaScript and localStorage.</li>
             <li><strong>Game manual or wiki.</strong> Create a simple how-to-play guide and link it from the project page. Helps new players understand mechanics.</li>
@@ -376,7 +390,7 @@
         <div class="card sticky">
           <h3>Success Criteria</h3>
           <ul>
-            <li><strong>Export:</strong> Game exports from GDevelop as HTML5. Plays correctly when opened locally.</li>
+            <li><strong>Export:</strong> Game exports from GDevelop as HTML5, and the folder is complete.</li>
             <li><strong>Project page:</strong> HTML page includes title, description, team credits, screenshots, trailer, and game embed.</li>
             <li><strong>Live URL:</strong> Accessible at https://username.github.io/projects/...</li>
             <li><strong>Playable:</strong> Game loads and is playable from a different device/browser.</li>
@@ -394,7 +408,7 @@
             <li><strong>Slow game load.</strong> GDevelop exports can be large. Give it 5–10 seconds to load assets. If it times out, optimize images in your game project and re-export.</li>
             <li><strong>Game works locally but not on GitHub.</strong> Often a relative path issue. Double-check folder structure and update src/href attributes.</li>
             <li><strong>Trailer doesn't embed.</strong> If using YouTube, make sure to use the embed URL (youtube.com/embed/VIDEO_ID), not the watch URL.</li>
-            <li><strong>Forgot to push to GitHub.</strong> Test the live URL immediately after pushing. If it's not live, wait 2 minutes and refresh. If still not live, check GitHub Actions for build errors.</li>
+            <li><strong>Forgot to push to GitHub.</strong> Test the live URL immediately after pushing. If it's not live, wait 2 minutes and refresh. If still not live, check Settings → Pages for a build message.</li>
           </ul>
         </div>
 
@@ -412,7 +426,7 @@
           <h3>Troubleshooting</h3>
           <p><strong>Game doesn't load?</strong> Open your browser's console (F12 → Console) and look for error messages. Common issues:</p>
           <ul class="list-tight">
-            <li>CORS errors — usually means a file path is wrong</li>
+            <li>CORS errors — usually a wrong file path, or the game was opened from a local file instead of the live site</li>
             <li>Missing assets — check that image/audio files were included in the GDevelop export</li>
             <li>JavaScript errors — try a different browser or clear your cache</li>
           </ul>
