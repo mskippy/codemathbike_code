@@ -118,8 +118,9 @@
           <h2>Practice 4: Draw with the Arrow Keys</h2>
           <p><strong>Goal:</strong> The arrow keys move a pen that draws a line. Pressing <strong>c</strong> clears the drawing.</p>
           <p><strong>Predict:</strong> Why do we need one <code>def</code> for each key?</p>
+
           <h3>Mini Lesson: Functions with <code>def</code></h3>
-          <p>A <strong>function</strong> is a named set of instructions. You write it once with <code>def</code>, then run it as many times as you like. Read this example and predict what it prints:</p>
+          <p>A <strong>function</strong> is a named set of instructions. You write it once with <code>def</code>, then run it whenever you need it. Read this example and predict what it prints:</p>
           <pre><code>def wave():
     print("Hi!")
     print("Bye!")
@@ -130,27 +131,38 @@ wave()</code></pre>
             <li>The <code>def</code> line names the function, has round brackets, and ends with a colon.</li>
             <li>The indented lines are the instructions. They do <strong>not</strong> run when you define the function.</li>
             <li>The line <code>wave()</code> <strong>calls</strong> the function, so the instructions run.</li>
-            <li>When you link a key, write the name <strong>without</strong> brackets, such as <code>screen.onkey(draw_up, "Up")</code>. You are giving the key the function, not calling it.</li>
           </ul>
+
+          <h3>How the Keys Use Your Functions</h3>
+          <p>You will <strong>not</strong> call <code>draw_up()</code> yourself. Instead, you tell the screen which function to run for each key. When the key is pressed, Python runs that function. Note that the key link has <strong>no brackets</strong> after the function name.</p>
+
+          <h3>Steps</h3>
           <ol>
-            <li>Under <code># Practice 4</code>, create a turtle called <code>brush</code>, set its speed, and put the pen down:
+            <li><strong>Create the brush.</strong> Under <code># Practice 4</code>, type this:
               <pre><code>brush = turtle.Turtle()
 brush.speed(0)
 brush.pendown()</code></pre>
             </li>
-            <li>Write a <code>def</code> called <code>draw_up</code>. Copy this, then check the indentation:
+            <li><strong>Write the four movement functions.</strong> Each one starts at the left edge of the file. The lines inside it are indented four spaces. Copy <code>draw_up</code> first, then check your indentation:
               <pre><code>def draw_up():
     brush.setheading(90)
     brush.forward(20)</code></pre>
             </li>
-            <li>Write <code>draw_down</code> the same way, using heading <code>270</code>. Write <code>draw_left</code> with heading <code>180</code>, and <code>draw_right</code> with heading <code>0</code>.</li>
-            <li>Write a <code>def</code> called <code>clear_drawing</code> that runs <code>brush.clear()</code>.</li>
-            <li>Create the screen and start listening for keys:
+            <li>Write <code>draw_down</code> the same way, using <code>brush.setheading(270)</code>. Write <code>draw_left</code> with <code>brush.setheading(180)</code>, and <code>draw_right</code> with <code>brush.setheading(0)</code>. Each one still needs <code>brush.forward(20)</code>.</li>
+            <li><strong>Write the clear function.</strong> Write a <code>def</code> called <code>clear_drawing</code>. Inside it, type <code>brush.clear()</code>.</li>
+            <li><strong>Set up the keyboard.</strong> Below your functions, still under <code># Practice 4</code>, type this:
               <pre><code>screen = turtle.Screen()
 screen.listen()</code></pre>
             </li>
-            <li>Link each key to its function. For example: <code>screen.onkey(draw_up, "Up")</code>. Do the same for <code>"Down"</code>, <code>"Left"</code>, <code>"Right"</code>, and <code>"c"</code> (for <code>clear_drawing</code>).</li>
-            <li>At the very bottom of the file, write <code>turtle.done()</code>. This is the only <code>turtle.done()</code> in the file. Save and run the file. <strong>Click the turtle window</strong>, then press the keys and test them. Close the window to finish.</li>
+            <li><strong>Link each key to its function.</strong> Type all five lines below the code from step 5:
+              <pre><code>screen.onkey(draw_up, "Up")
+screen.onkey(draw_down, "Down")
+screen.onkey(draw_left, "Left")
+screen.onkey(draw_right, "Right")
+screen.onkey(clear_drawing, "c")</code></pre>
+            </li>
+            <li><strong>Check the bottom of the file.</strong> The <code>turtle.done()</code> line should be the last line. Do not write any other <code>turtle.done()</code>.</li>
+            <li><strong>Save and run the file.</strong> Click the turtle window, then press the arrow keys and the <strong>c</strong> key. If nothing happens when you press a key, check that you clicked the window first.</li>
           </ol>
         </section>
 
@@ -163,7 +175,7 @@ screen.listen()</code></pre>
     brush.color("red")</code></pre>
             </li>
             <li>Write a <code>def</code> called <code>make_blue</code> that runs <code>brush.color("blue")</code>.</li>
-            <li>Link the keys: <code>screen.onkey(make_red, "r")</code> and <code>screen.onkey(make_blue, "b")</code>. Put these lines above <code>turtle.done()</code>.</li>
+            <li>Under <code># Level Up</code>, link the keys: <code>screen.onkey(make_red, "r")</code> and <code>screen.onkey(make_blue, "b")</code>. These lines go after your functions and above <code>turtle.done()</code>.</li>
             <li>Save and run the file. Draw a line, press <strong>r</strong>, then draw again. What changes?</li>
           </ol>
         </section>
