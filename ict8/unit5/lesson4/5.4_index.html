@@ -48,24 +48,6 @@
         </section>
 
         <section class="card">
-          <h2>Mini Lesson: Functions with <code>def</code></h2>
-          <p>A <strong>function</strong> is a named set of instructions. You write it once with <code>def</code>, then run it as many times as you like.</p>
-          <p>Read this example, then predict what it prints before you run it:</p>
-          <pre><code>def wave():
-    print("Hi!")
-    print("Bye!")
-
-wave()
-wave()</code></pre>
-          <ol>
-            <li>The <code>def</code> line names the function (<code>wave</code>), has round brackets, and ends with a colon.</li>
-            <li>The indented lines underneath are the instructions. They do <strong>not</strong> run when you define the function.</li>
-            <li>The line <code>wave()</code> <strong>calls</strong> the function, so the instructions run. Calling it twice runs them twice.</li>
-          </ol>
-          <p><strong>Remember for the keyboard practice:</strong> when you link a key, write the name <strong>without</strong> brackets, for example <code>screen.onkey(draw_up, "Up")</code>. You are giving the key the function, not calling it.</p>
-        </section>
-
-        <section class="card">
           <h2>Set Up: Get Your Practice File</h2>
           <ol>
             <li>Download <a href="/ict8/unit5/lesson4/turtle_practice_template.py" download><strong>turtle_practice_template.py</strong></a>.</li>
@@ -124,6 +106,20 @@ wave()</code></pre>
           <h2>Practice 4: Draw with the Arrow Keys</h2>
           <p><strong>Goal:</strong> The arrow keys move a pen that draws a line. Pressing <strong>c</strong> clears the drawing.</p>
           <p><strong>Predict:</strong> Why do we need one <code>def</code> for each key?</p>
+          <h3>Mini Lesson: Functions with <code>def</code></h3>
+          <p>A <strong>function</strong> is a named set of instructions. You write it once with <code>def</code>, then run it as many times as you like. Read this example and predict what it prints:</p>
+          <pre><code>def wave():
+    print("Hi!")
+    print("Bye!")
+
+wave()
+wave()</code></pre>
+          <ul>
+            <li>The <code>def</code> line names the function, has round brackets, and ends with a colon.</li>
+            <li>The indented lines are the instructions. They do <strong>not</strong> run when you define the function.</li>
+            <li>The line <code>wave()</code> <strong>calls</strong> the function, so the instructions run.</li>
+            <li>When you link a key, write the name <strong>without</strong> brackets, such as <code>screen.onkey(draw_up, "Up")</code>. You are giving the key the function, not calling it.</li>
+          </ul>
           <ol>
             <li>Under <code># Practice 4</code>, create a turtle called <code>brush</code>, set its speed, and put the pen down:
               <pre><code>brush = turtle.Turtle()
