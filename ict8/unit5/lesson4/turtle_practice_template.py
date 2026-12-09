@@ -1,40 +1,21 @@
 # turtle_practice.py
 # ICT 8 Unit 5, Lesson 5.4: Movement with Turtle
-# Follow the steps on the 5.4 web page. Write each practice inside its own function.
+# Follow the directions on the 5.4 web page. Type your code below each comment.
 
 import turtle
 
-
-# Practice 1: Triangle
-def triangle():
-    pass
+# Practice 1: Draw a Triangle
 
 
-# Practice 2: Rectangle
-def rectangle():
-    pass
+# Practice 2: Draw a Rectangle
 
 
-# Practice 3: Thick blue star
-def star():
-    pass
+# Practice 3: Draw a Thick Blue Star
 
 
-# Practice 4: Drawing with the arrow keys (and the Level Up colour keys)
-def arrow_keys():
-    pass
+# Practice 4: Draw with the Arrow Keys
 
 
-# Menu: type a practice number and press Enter
-choice = input("Type a practice number (1, 2, 3 or 4) and press Enter: ")
+# Level Up: Colour Keys
 
-if choice == "1":
-    triangle()
-elif choice == "2":
-    rectangle()
-elif choice == "3":
-    star()
-elif choice == "4":
-    arrow_keys()
-else:
-    print("Please type 1, 2, 3 or 4.")
+# Write turtle.done() here, at the very bottom of the file. Only write it once.
