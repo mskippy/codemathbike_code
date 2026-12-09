@@ -4,6 +4,12 @@
 
 import turtle
 
+# Example: Draw a Square (already written for you. Run the file first and watch.)
+square_pen = turtle.Turtle()           # creates a turtle called square_pen that draws on the screen
+for side in range(4):                  # repeats the two lines below 4 times, once for each side of the square
+    square_pen.forward(100)            # moves square_pen 100 steps forward and draws a line
+    square_pen.left(90)                # turns square_pen 90 degrees left, ready for the next side
+
 # Practice 1: Draw a Triangle
 
 
@@ -18,4 +24,6 @@ import turtle
 
 # Level Up: Colour Keys
 
-# Write turtle.done() here, at the very bottom of the file. Only write it once.
+
+# Keep this line at the very bottom of the file. Write it only once.
+turtle.done()  # keeps the turtle window open so you can see your drawings
