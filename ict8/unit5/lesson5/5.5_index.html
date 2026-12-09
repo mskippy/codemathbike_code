@@ -138,6 +138,27 @@ screen = turtle.Screen()
             <li>Run the file. You should see a square border with the explorer in the middle.</li>
           </ol>
 
+          <h3>Quick Lesson: Defining a Function with <code>def</code></h3>
+          <p>A <strong>function</strong> is a named set of instructions. You write it once with <code>def</code>, then run it as many times as you like. You will write several of your own in Milestone 2.</p>
+          <p>Read this example, then predict what it prints before you run it:</p>
+          <pre><code>def wave():
+    print("Hi!")
+    print("Bye!")
+
+wave()
+wave()</code></pre>
+          <ol>
+            <li>The <code>def</code> line names the function (<code>wave</code>), has round brackets, and ends with a colon.</li>
+            <li>The indented lines underneath are the instructions. They do <strong>not</strong> run when you define the function.</li>
+            <li>The line <code>wave()</code> <strong>calls</strong> the function, so the instructions run. Calling it twice runs them twice.</li>
+          </ol>
+          <p><strong>Try it:</strong> Make a new file called <code>def_practice.py</code> in your <code>Coding</code> folder. Type the example above, run it, and check your prediction. Then change the text inside <code>wave()</code> so it says something different.</p>
+          <p><strong>Two things to remember for the game:</strong></p>
+          <ul>
+            <li>When you link a key, write the name <strong>without</strong> brackets: <code>screen.onkey(move_up, "Up")</code>. You are giving the key the function, not calling it.</li>
+            <li>If a function changes a variable like <code>score</code>, start the function with <code>global score</code>, as shown in the Helpful Commands table.</li>
+          </ul>
+
           <h3>Milestone 2: Arrow-key movement</h3>
           <ol>
             <li>Create the variables <code>score</code> and <code>moves</code>, both set to 0.</li>
