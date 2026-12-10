@@ -79,7 +79,7 @@
 
             <li><strong>Configure export settings.</strong>
               <ul>
-                <li><strong>Project name:</strong> Something simple, no spaces. Example: <code>tower_escape</code> or <code>mystery_museum</code></li>
+                <li><strong>Project name:</strong> Something simple, no spaces. Example: <code>boundless</code> or <code>mystery_museum</code></li>
                 <li><strong>Output format:</strong> Choose "ZIP file" (you'll extract it later and upload to GitHub)</li>
                 <li><strong>Optimize for size:</strong> Check this box to reduce file size (speeds up loading)</li>
               </ul>
@@ -143,7 +143,7 @@
               <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
                 username.github.io-main/<br>
                 └── projects/<br>
-                    └── tower_escape/<br>
+                    └── boundless/<br>
                         ├── index.html<br>
                         ├── hero.jpg<br>
                         └── game/ (your GDevelop export, renamed)
@@ -155,7 +155,7 @@
 &lt;!DOCTYPE html&gt;<br>
 &lt;html&gt;<br>
 &lt;head&gt;<br>
-&nbsp;&nbsp;&lt;title&gt;Tower Escape - Game Project&lt;/title&gt;<br>
+&nbsp;&nbsp;&lt;title&gt;Boundless - Game Project&lt;/title&gt;<br>
 &nbsp;&nbsp;&lt;style&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f0f0f0; }<br>
 &nbsp;&nbsp;&nbsp;&nbsp;.container { max-width: 900px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; }<br>
@@ -166,11 +166,11 @@
 &lt;/head&gt;<br>
 &lt;body&gt;<br>
 &nbsp;&nbsp;&lt;div class="container"&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Tower Escape&lt;/h1&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Boundless&lt;/h1&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;&lt;strong&gt;By: Team Alpha&lt;/strong&gt;&lt;/p&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="hero.jpg" alt="Tower Escape screenshot"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="hero.jpg" alt="Boundless screenshot"&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;About&lt;/h2&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;A fast-paced platformer where you race against time to reach the top of a crumbling tower. Jump, dodge, and stomp your way past obstacles and enemies. Can you escape before the tower falls?&lt;/p&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;A platformer where you move through levels collecting gems and coins to find the treasure. Jump, and stomp on enemies to clear your path.&lt;/p&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Team Credits&lt;/h2&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;ul&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;Creative Director: Alex&lt;/li&gt;<br>
@@ -179,11 +179,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;/ul&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Gameplay&lt;/h2&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="screenshot1.jpg" alt="Gameplay"&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="screenshot2.jpg" alt="Boss fight"&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;img src="screenshot2.jpg" alt="Collecting gems"&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Trailer&lt;/h2&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;iframe width="100%" height="400" src="https://www.youtube.com/embed/VIDEO_ID" title="Tower Escape Trailer"&gt;&lt;/iframe&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;iframe width="100%" height="400" src="https://www.youtube.com/embed/VIDEO_ID" title="Boundless Trailer"&gt;&lt;/iframe&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;h2&gt;Play Now&lt;/h2&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&lt;iframe class="game-embed" src="./game/" title="Tower Escape Game"&gt;&lt;/iframe&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;iframe class="game-embed" src="./game/" title="Boundless Game"&gt;&lt;/iframe&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;&lt;a href="./game.zip" download&gt;Download Game (ZIP)&lt;/a&gt;&lt;/p&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;&lt;a href="../"&gt;← Back to Portfolio&lt;/a&gt;&lt;/p&gt;<br>
 &nbsp;&nbsp;&lt;/div&gt;<br>
@@ -247,20 +247,21 @@
             <li><strong>Extract and save to your H: drive.</strong>
               <ul>
                 <li>Right-click the ZIP in Downloads and choose <strong>Extract All</strong></li>
-                <li>Move the <code>username.github.io-main</code> folder to your H: drive (for example, <code>H:\ICT 9\username.github.io-main</code>). Don't leave it in Downloads.</li>
+                <li>Extract All creates a folder with another <code>username.github.io-main</code> folder inside it. Copy the <strong>inner</strong> folder to your H: drive (for example, <code>H:\ICT 9\username.github.io-main</code>). You should not have a folder inside a folder on H:.</li>
+                <li>Delete the extracted copy in Downloads so you don't work in the wrong one.</li>
               </ul>
             </li>
 
             <li><strong>Open that folder in VS Code.</strong> Go to <strong>File → Open Folder</strong> and choose <code>username.github.io-main</code> on H:. Work only in this folder from now on. It's the copy you will upload to GitHub.</li>
 
-            <li><strong>Make your project folder.</strong> Inside <code>username.github.io-main</code>, open the <code>projects</code> folder (create it if it isn't there). Create a folder for your game using lowercase letters, numbers, and underscores only, for example <code>tower_escape</code>. Copy your project page <code>index.html</code>, <code>hero.jpg</code>, and your screenshots into it.</li>
+            <li><strong>Make your project folder.</strong> Inside <code>username.github.io-main</code>, open the <code>projects</code> folder (create it if it isn't there). Create a folder for your game using lowercase letters, numbers, and underscores only, for example <code>boundless</code>. Copy your project page <code>index.html</code>, <code>hero.jpg</code>, and your screenshots into it.</li>
 
             <li><strong>Add your game files as <code>game</code>.</strong> Copy the export folder from Task 1 into your project folder and rename it to <code>game</code>. The game's own <code>index.html</code> goes inside <code>game/</code>, so the layout is:
               <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
                 username.github.io-main/<br>
                 ├── index.html (your portfolio home page)<br>
                 └── projects/<br>
-                    └── tower_escape/<br>
+                    └── boundless/<br>
                         ├── index.html (your project page)<br>
                         ├── hero.jpg<br>
                         └── game/<br>
@@ -270,10 +271,10 @@
 
             <li><strong>Add your game to your home page.</strong> Open the <code>index.html</code> in the top folder (<code>username.github.io-main</code>), not the one in your project folder. Add a card for your game in your Projects section, like this:
               <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
-&lt;a href="/projects/tower_escape/"&gt;<br>
-&nbsp;&nbsp;&lt;h3&gt;Tower Escape&lt;/h3&gt;<br>
-&nbsp;&nbsp;&lt;img src="/projects/tower_escape/hero.jpg" alt="Game poster"&gt;<br>
-&nbsp;&nbsp;&lt;p&gt;A platformer where you race the clock to escape a crumbling tower.&lt;/p&gt;<br>
+&lt;a href="/projects/boundless/"&gt;<br>
+&nbsp;&nbsp;&lt;h3&gt;Boundless&lt;/h3&gt;<br>
+&nbsp;&nbsp;&lt;img src="/projects/boundless/hero.jpg" alt="Game poster"&gt;<br>
+&nbsp;&nbsp;&lt;p&gt;A platformer where you collect gems and coins on your way to the treasure.&lt;/p&gt;<br>
 &lt;/a&gt;
               </div>
             </li>
@@ -282,7 +283,7 @@
               <ul>
                 <li>Go to your repo on github.com and click <strong>Add file</strong>, then <strong>Upload files</strong>. Chrome or Edge works best.</li>
                 <li>Drag your <code>projects</code> folder and your top-level <code>index.html</code> into the box. GitHub keeps the folder structure.</li>
-                <li>Under <strong>Commit changes</strong>, type <code>Ship: add tower_escape project page</code></li>
+                <li>Under <strong>Commit changes</strong>, type <code>Ship: add boundless project page</code></li>
                 <li>Choose <strong>Commit directly to the main branch</strong>, then click <strong>Commit changes</strong></li>
                 <li>GitHub accepts up to 100 files per upload. If your export has more, ask your teacher how to split the upload.</li>
                 <li>Wait 1–2 minutes for GitHub Pages to update.</li>
@@ -292,7 +293,7 @@
 
             <li><strong>Test the live URLs.</strong>
               <ul>
-                <li>Open <strong>https://username.github.io/projects/tower_escape/</strong> in your browser</li>
+                <li>Open <strong>https://username.github.io/projects/boundless/</strong> in your browser</li>
                 <li>Check:
                   <ul>
                     <li>✓ Project page loads and looks good</li>
@@ -322,7 +323,7 @@
 
             <li><strong>Share the URL.</strong> Post in your team's Teams channel:
               <ul>
-                <li>Your live game URL: <code>https://username.github.io/projects/tower_escape/</code></li>
+                <li>Your live game URL: <code>https://username.github.io/projects/boundless/</code></li>
                 <li>A screenshot or 1-sentence celebration ("Live! Play my game!")</li>
                 <li>Any caveats ("best on Chrome," "might lag on older devices," etc.)</li>
               </ul>
@@ -403,7 +404,7 @@
         <div class="card sticky">
           <h3>Watch Out For</h3>
           <ul>
-            <li><strong>Game doesn't load in the iframe.</strong> Check that the GDevelop export folder path is correct. If hosted at /projects/tower_escape/game/, the iframe src should be "./game/" (relative path).</li>
+            <li><strong>Game doesn't load in the iframe.</strong> Check that the GDevelop export folder path is correct. If hosted at /projects/boundless/game/, the iframe src should be "./game/" (relative path).</li>
             <li><strong>404 errors on images or files.</strong> Verify file names match exactly (case-sensitive on GitHub). A file named "Hero.jpg" won't load if you reference "hero.jpg".</li>
             <li><strong>Slow game load.</strong> GDevelop exports can be large. Give it 5–10 seconds to load assets. If it times out, optimize images in your game project and re-export.</li>
             <li><strong>Game works locally but not on GitHub.</strong> Often a relative path issue. Double-check folder structure and update src/href attributes.</li>
@@ -418,7 +419,7 @@
             <li><strong>Embed a YouTube trailer:</strong> <code>&lt;iframe width="100%" height="400" src="https://www.youtube.com/embed/VIDEO_ID" title="Trailer"&gt;&lt;/iframe&gt;</code></li>
             <li><strong>Embed your GDevelop game:</strong> <code>&lt;iframe class="game-embed" src="./game/" title="Game"&gt;&lt;/iframe&gt;</code></li>
             <li><strong>Image with alt text:</strong> <code>&lt;img src="screenshot.jpg" alt="Gameplay showing the boss fight"&gt;</code></li>
-            <li><strong>Open Graph meta tag (for social sharing):</strong> <code>&lt;meta property="og:image" content="https://username.github.io/projects/tower_escape/hero.jpg"&gt;</code></li>
+            <li><strong>Open Graph meta tag (for social sharing):</strong> <code>&lt;meta property="og:image" content="https://username.github.io/projects/boundless/hero.jpg"&gt;</code></li>
           </ul>
         </div>
 
