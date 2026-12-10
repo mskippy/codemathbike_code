@@ -219,6 +219,15 @@
               </ul>
             </li>
 
+            <li><strong>Size the game frame to match your game.</strong> A game frame that's too small or too tall makes the game hard to play.
+              <ul>
+                <li>Find your game's window size in GDevelop (width and height, in pixels). Boundless uses 1820 × 1024.</li>
+                <li>In the <code>.game-embed</code> CSS, set <code>aspect-ratio</code> to your width divided by your height. For Boundless, that's <code>aspect-ratio: 1820 / 1024;</code>. Use the numbers from your own game.</li>
+                <li>Add <code>allowfullscreen</code> to the game's <code>&lt;iframe&gt;</code> tag so visitors can play full screen.</li>
+                <li>Test on the live site. If the game looks cut off, check the aspect ratio first.</li>
+              </ul>
+            </li>
+
             <li><strong>Add images to your project folder.</strong> In the same folder as <code>index.html</code>, add:
               <ul>
                 <li><code>hero.jpg</code> — Your poster or a striking screenshot</li>
