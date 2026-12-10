@@ -52,8 +52,8 @@
 
         <!-- 3.6.2: Task 1 — Export from GDevelop -->
         <div class="card">
-          <h2>Task 1: Set Up and Export 🟢</h2>
-          <p><strong>Goal:</strong> Set up your site folder first, then export your game into it as a playable web build.</p>
+          <h2>Task 1: Set Up Your Site 🟢</h2>
+          <p><strong>Goal:</strong> Get your site folder ready on your computer before you build anything.</p>
           <p><em>Duration: 30 minutes–1 hour</em></p>
 
           <ol>
@@ -74,67 +74,11 @@
 
             <li><strong>Open that folder in VS Code.</strong> Go to <strong>File → Open Folder</strong> and choose <code>username.github.io-main</code> on H:. Work only in this folder from now on. It's the copy you will upload to GitHub.</li>
 
-            <li><strong>Make your project folder.</strong> Inside <code>username.github.io-main</code>, open the <code>projects</code> folder (create it if it isn't there). Create a folder for your game using lowercase letters, numbers, and underscores only, for example <code>boundless</code>. Copy your project page <code>index.html</code>, <code>hero.jpg</code>, and your screenshots into it.</li>
+            <li><strong>Make your project folder.</strong> Inside <code>username.github.io-main</code>, create a folder for your game at the top level (next to <code>work.html</code>). Use lowercase letters, numbers, and underscores only, for example <code>boundless</code>. Leave it empty for now. You'll add your page in Task 2.</li>
 
-                        <li><strong>Open your finished game in GDevelop.</strong> Make sure it plays correctly in preview mode. If there are crashes or obvious bugs, fix them first. You're about to ship this.</li>
+                                  </ol>
 
-            <li><strong>Test the game one final time.</strong>
-              <ul>
-                <li>Play through start to finish</li>
-                <li>Try edge cases (jump in weird spots, click buttons multiple times, etc.)</li>
-                <li>Check that all scenes load and transitions work</li>
-                <li>Verify that the HUD, art, and audio all work</li>
-              </ul>
-              <p>If you find issues, fix them and test again. A buggy shipped game is worse than a late game.</p>
-            </li>
-
-            <li><strong>Prepare for export.</strong> In GDevelop:
-              <ul>
-                <li>Open the menu: <strong>File → Export</strong>. Under <strong>Publish on Stores</strong>, select <strong>Browser</strong>. Then choose <strong>HTML5 (for external websites)</strong>.</li>
-                <li>Don't choose <strong>gd.games</strong> or the one-click online upload. Those give a link, not the folder you need.</li>
-                <li>Choose your project folder (<code>projects\your_game\</code>) as the save folder, then click <strong>Export as HTML5 Game</strong>.</li>
-              </ul>
-            </li>
-
-            <li><strong>Configure export settings.</strong>
-              <ul>
-                <li><strong>Folder name:</strong> Type <code>game</code>.</li>
-                <li><strong>Leave the other settings as they are.</strong> Your teacher can tell you if a setting needs changing.</li>
-              </ul>
-            </li>
-
-            <li><strong>Export and find the folder.</strong>
-              <ul>
-                <li>Wait for GDevelop to finish. It shows a message when the export is done.</li>
-                <li>Click <strong>Open the exported game folder</strong>. You'll see many files. <code>index.html</code> is the entry point.</li>
-                <li>Your <code>game</code> folder is now inside your project folder. It should hold only the exported files.</li>
-              </ul>
-            </li>
-
-            <li><strong>Check the export folder.</strong>
-              <ul>
-                <li>Open the exported folder and confirm <code>index.html</code> is there.</li>
-                <li>Open <code>projects\your_game\game</code> and check that the files are there.</li>
-                <li>Don't double-click <code>index.html</code> to test. Exported games often won't run from a file on your computer. You'll test the game on your live site in Task 3.</li>
-              </ul>
-              <p style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-size: 0.9rem;"><strong>Common issue:</strong> The game doesn't load or runs slowly. Try: (1) wait 5–10 seconds for assets to load, (2) check your browser's console for errors (F12 → Console tab), (3) try a different browser.</p>
-            </li>
-
-            <li><strong>Organize the files.</strong> Your game folder should look like this:
-              <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
-                game/<br>
-                ├── index.html<br>
-                ├── game.js<br>
-                ├── assets/<br>
-                │   ├── images/<br>
-                │   └── audio/<br>
-                └── (other GDevelop-generated files)<br>
-              </div>
-              <p><span class="checkpoint">🟢 Your game folder is in your project folder. Ready for Task 2.</span></p>
-            </li>
-          </ol>
-
-          <p><strong>Checkpoint:</strong> Your site folder is set up, and the game exports as HTML5 into <code>projects\your_game\game</code> with <code>index.html</code> and all the game files.</p>
+          <p><strong>Checkpoint:</strong> Your site folder is open in VS Code, and the <code>your_game</code> folder is there.</p>
         </div>
 
         <!-- 3.6.3: Task 2 — Create a Project Page -->
@@ -157,28 +101,28 @@
               </ul>
             </li>
 
-            <li><strong>Create the HTML file.</strong> In your project folder from Task 1, create a file named <code>index.html</code>. Your <code>game</code> folder is already there:
+            <li><strong>Create the HTML file.</strong> In your game folder from Task 1 (<code>boundless</code>, for example), create a file named <code>index.html</code>. Your <code>game</code> folder is already there:
               <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
                 username.github.io-main/<br>
-                └── projects/<br>
-                    └── boundless/<br>
-                        ├── index.html<br>
-                        ├── hero.jpg<br>
-                        └── game/ (your GDevelop export, renamed)
+                ├── work.html<br>
+                └── boundless/<br>
+                    ├── index.html<br>
+                    ├── hero.jpg<br>
+                    └── game/ (your GDevelop export, renamed)
               </div>
             </li>
 
-            <li><strong>Write the project page.</strong> <a href="project-page-template.html" download>Download the project page template</a>, or copy the code below. Save it as a new file named <code>index.html</code> in your project folder. It replaces the empty file from step 2.
+            <li><strong>Write the project page.</strong> <a href="project-page-template.html" download>Download the project page template</a>, or copy the code below. Save it as a new file named <code>index.html</code> in your game folder. It replaces the empty file from step 2.
               <pre style="background: #f5f5f5; padding: 1rem; border-left: 3px solid #666; overflow-x: auto; font-size: 0.8rem;"><code>&lt;!DOCTYPE html&gt;
 &lt;html lang="en"&gt;
 &lt;head&gt;
   &lt;meta charset="UTF-8"&gt;
   &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
-  &lt;!-- TEMPLATE: copy this file to projects/your_game/index.html, then replace every YOUR_GAME and [Your name] --&gt;
+  &lt;!-- TEMPLATE: copy this file to your_game/index.html, then replace every YOUR_GAME and [Your name] --&gt;
   &lt;title&gt;YOUR_GAME - [Your name]&lt;/title&gt;
   &lt;meta name="description" content="One sentence about your game."&gt;
-  &lt;!-- This path works once the file is in projects/your_game/ --&gt;
-  &lt;link rel="stylesheet" href="../../css/style.css"&gt;
+  &lt;!-- This path works once the file is in your_game/ --&gt;
+  &lt;link rel="stylesheet" href="../css/style.css"&gt;
   &lt;style&gt;
     /* Project page additions. Students can change these or delete them. */
     main img { max-width: 100%; border-radius: 12px; border: none; }
@@ -211,9 +155,9 @@
   &lt;header&gt;
     &lt;h1&gt;YOUR_GAME&lt;/h1&gt;
     &lt;nav&gt;
-      &lt;a href="../../index.html"&gt;Home&lt;/a&gt;
-      &lt;a href="../../about.html"&gt;About Me&lt;/a&gt;
-      &lt;a href="../../work.html" aria-current="page"&gt;My Work&lt;/a&gt;
+      &lt;a href="../index.html"&gt;Home&lt;/a&gt;
+      &lt;a href="../about.html"&gt;About Me&lt;/a&gt;
+      &lt;a href="../work.html" aria-current="page"&gt;My Work&lt;/a&gt;
     &lt;/nav&gt;
   &lt;/header&gt;
 
@@ -255,7 +199,7 @@
       &lt;/p&gt;
     &lt;/section&gt;
 
-    &lt;p&gt;&lt;a href="../../work.html"&gt;← Back to My Work&lt;/a&gt;&lt;/p&gt;
+    &lt;p&gt;&lt;a href="../work.html"&gt;← Back to My Work&lt;/a&gt;&lt;/p&gt;
   &lt;/main&gt;
 
   &lt;footer&gt;
@@ -266,7 +210,7 @@
 </code></pre>
               <ul>
                 <li>Replace every <code>YOUR_GAME</code> and <code>[Your name]</code> with your own text.</li>
-                <li>The line <code>href="../../css/style.css"</code> connects your page to your site's style. Keep it.</li>
+                <li>The line <code>href="../css/style.css"</code> connects your page to your site's style. Keep it.</li>
                 <li>Delete the TEMPLATE comment at the top when you're done.</li>
               </ul>
             </li>
@@ -313,21 +257,87 @@
               </ul>
               <p><span class="checkpoint">🟢 Project page is written and images are named correctly.</span></p>
             </li>
+            <li><strong>Upload your project page.</strong> Your page is ready, so put it on GitHub now. The game files come later.
+              <ul>
+                <li>On github.com, open your repo, click <strong>Add file → Create new file</strong>, and type <code>your_game/index.html</code> as the file name. GitHub creates the <code>your_game</code> folder for you.</li>
+                <li>Open the <code>index.html</code> you wrote in your editor, copy everything, and paste it into the big box on GitHub.</li>
+                <li>Under <strong>Commit changes</strong>, type <code>Ship: add your_game project page</code>, choose <strong>Commit directly to the main branch</strong>, then click <strong>Commit changes</strong>.</li>
+                <li>Now add your hero image: open <strong>your_game</strong>, click <strong>Add file → Upload files</strong>, drag in your hero image (and any screenshots), and commit with <code>Ship: add your_game images</code>.</li>
+                <li>The game frame will be empty until your game files are uploaded in Task 3. That's expected.</li>
+              </ul>
+            </li>
           </ol>
 
-          <p><strong>Checkpoint:</strong> Project page is written and images are added. The live test is in Task 3.</p>
+          <p><strong>Checkpoint:</strong> Project page is written, and it's committed to GitHub. The game files come in Task 3.</p>
         </div>
 
         <!-- 3.6.4: Task 3 — Publish to GitHub & Test -->
         <div class="card">
-          <h2>Task 3: Upload to GitHub & Test 🟢</h2>
-          <p><strong>Goal:</strong> Upload your project to GitHub and check the game on a live URL.</p>
+          <h2>Task 3: Export, Upload &amp; Test 🟢</h2>
+          <p><strong>Goal:</strong> Export your game into your project folder, link it from My Work, and check it on a live URL.</p>
           <p><em>Duration: 1–2 class periods</em></p>
 
           <ol>
+<li><strong>Open your finished game in GDevelop.</strong> Make sure it plays correctly in preview mode. If there are crashes or obvious bugs, fix them first. You're about to ship this.</li>
+
+            <li><strong>Test the game one final time.</strong>
+              <ul>
+                <li>Play through start to finish</li>
+                <li>Try edge cases (jump in weird spots, click buttons multiple times, etc.)</li>
+                <li>Check that all scenes load and transitions work</li>
+                <li>Verify that the HUD, art, and audio all work</li>
+              </ul>
+              <p>If you find issues, fix them and test again. A buggy shipped game is worse than a late game.</p>
+            </li>
+
+            <li><strong>Prepare for export.</strong> In GDevelop:
+              <ul>
+                <li>Open the menu: <strong>File → Export</strong>. Under <strong>Publish on Stores</strong>, select <strong>Browser</strong>. Then choose <strong>HTML5 (for external websites)</strong>.</li>
+                <li>Don't choose <strong>gd.games</strong> or the one-click online upload. Those give a link, not the folder you need.</li>
+                <li>Choose your game folder (<code>your_game\</code>) as the save folder, then click <strong>Export as HTML5 Game</strong>.</li>
+              </ul>
+            </li>
+
+            <li><strong>Configure export settings.</strong>
+              <ul>
+                <li><strong>Folder name:</strong> Type <code>game</code>.</li>
+                <li><strong>Leave the other settings as they are.</strong> Your teacher can tell you if a setting needs changing.</li>
+              </ul>
+            </li>
+
+            <li><strong>Export and find the folder.</strong>
+              <ul>
+                <li>Wait for GDevelop to finish. It shows a message when the export is done.</li>
+                <li>Click <strong>Open the exported game folder</strong>. You'll see many files. <code>index.html</code> is the entry point.</li>
+                <li>Your <code>game</code> folder is now inside your_game. It should hold only the exported files.</li>
+              </ul>
+            </li>
+
+            <li><strong>Check the export folder.</strong>
+              <ul>
+                <li>Open the exported folder and confirm <code>index.html</code> is there.</li>
+                <li>Open <code>your_game\game</code> and check that the files are there.</li>
+                <li>Don't double-click <code>index.html</code> to test. Exported games often won't run from a file on your computer. You'll test the game on your live site in Task 3.</li>
+              </ul>
+              <p style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-size: 0.9rem;"><strong>Common issue:</strong> The game doesn't load or runs slowly. Try: (1) wait 5–10 seconds for assets to load, (2) check your browser's console for errors (F12 → Console tab), (3) try a different browser.</p>
+            </li>
+
+            <li><strong>Organize the files.</strong> Your game folder should look like this:
+              <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
+                game/<br>
+                ├── index.html<br>
+                ├── game.js<br>
+                ├── assets/<br>
+                │   ├── images/<br>
+                │   └── audio/<br>
+                └── (other GDevelop-generated files)<br>
+              </div>
+              <p><span class="checkpoint">🟢 Your game folder is inside your_game. Ready to upload.</span></p>
+            </li>
+
             <li><strong>Add your game to your My Work page.</strong> Open <code>work.html</code> in the top folder (<code>username.github.io-main</code>), not the one in your project folder. In the project grid, add a card that links to your game page, like this:
               <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
-&lt;a href="projects/boundless/" style="text-decoration: none; color: inherit;"&gt;<br>
+&lt;a href="boundless/" style="text-decoration: none; color: inherit;"&gt;<br>
 &nbsp;&nbsp;&lt;section class="card"&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;h3&gt;🎮 Boundless&lt;/h3&gt;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;A platformer where you collect gems and coins on your way to the treasure.&lt;/p&gt;<br>
@@ -337,21 +347,19 @@
               </div>
             </li>
 
-            <li><strong>Upload everything in one commit.</strong>
+            <li><strong>Upload the game and your My Work page.</strong>
               <ul>
-                <li>Go to your repo on github.com and click <strong>Add file</strong>, then <strong>Upload files</strong>. Chrome or Edge works best.</li>
-                <li>Drag your <code>projects</code> folder and your top-level <code>work.html</code> into the box. GitHub keeps the folder structure.</li>
-                <li>Under <strong>Commit changes</strong>, type <code>Ship: add boundless project page</code></li>
-                <li>Choose <strong>Commit directly to the main branch</strong>, then click <strong>Commit changes</strong></li>
-                <li>GitHub accepts up to 100 files per upload. If your export has more, ask your teacher how to split the upload.</li>
-                <li>Wait 1–2 minutes for GitHub Pages to update.</li>
+                <li><strong>Create the game folder.</strong> On github.com, open <strong>your_game</strong>, click <strong>Add file → Create new file</strong>, and type <code>game/placeholder.txt</code> as the file name. Leave it empty and click <strong>Commit changes</strong>. This creates the <code>game</code> folder.</li>
+                <li><strong>Upload the game files.</strong> Open the <code>game</code> folder on GitHub, click <strong>Add file → Upload files</strong>, and drag the <strong>contents</strong> of your exported game folder into the box (not the folder itself). Chrome or Edge works best. If you have more than 100 files, upload them in two batches.</li>
+                <li>Under <strong>Commit changes</strong>, type <code>Ship: add your_game game files</code>, choose <strong>Commit directly to the main branch</strong>, then click <strong>Commit changes</strong>.</li>
+                <li><strong>Check subfolders.</strong> If your export has subfolders, create each one the same way (for example <code>game/assets/placeholder.txt</code>), open it, and upload its files into it.</li>
+                <li><strong>Link your game from My Work.</strong> Open <code>work.html</code> (already at the top level of your repo) and edit it to add your card. Commit with <code>Ship: link your_game from My Work</code>, then wait 1–2 minutes for GitHub Pages to update.</li>
               </ul>
             </li>
 
-
             <li><strong>Test the live URLs.</strong>
               <ul>
-                <li>Open <strong>https://username.github.io/projects/boundless/</strong> in your browser</li>
+                <li>Open <strong>https://username.github.io/your_game/</strong> in your browser</li>
                 <li>Check:
                   <ul>
                     <li>✓ Project page loads and looks good</li>
@@ -382,7 +390,7 @@
 
             <li><strong>Share the URL.</strong> Post in your team's Teams channel:
               <ul>
-                <li>Your live game URL: <code>https://username.github.io/projects/boundless/</code></li>
+                <li>Your live game URL: <code>https://username.github.io/your_game/</code></li>
                 <li>A screenshot or 1-sentence celebration ("Live! Play my game!")</li>
                 <li>Any caveats ("best on Chrome," "might lag on older devices," etc.)</li>
               </ul>
@@ -436,7 +444,7 @@
           <h2>Hand It In</h2>
           <p>Submit to Teams under <strong>"Lesson 3.6 — Ship It."</strong></p>
           <ul>
-            <li><strong>Live URL</strong> — The playable game page (https://username.github.io/projects/...)</li>
+            <li><strong>Live URL</strong> — The playable game page (https://username.github.io/your_game/)</li>
             <li><strong>Screenshot of the live page</strong> — Showing the project page with images, trailer, and game embed</li>
             <li><strong>Test report</strong> — Play the game on a different device and note: "Tested on [device/browser], game loads [yes/no], playable [yes/no], any issues encountered"</li>
             <li><strong>Link to your GitHub repo</strong> — So your team can see the source</li>
@@ -452,7 +460,7 @@
           <ul>
             <li><strong>Export:</strong> Game exports from GDevelop as HTML5, and the folder is complete.</li>
             <li><strong>Project page:</strong> HTML page includes title, description, team credits, screenshots, trailer, and game embed.</li>
-            <li><strong>Live URL:</strong> Accessible at https://username.github.io/projects/...</li>
+            <li><strong>Live URL:</strong> Accessible at https://username.github.io/your_game/</li>
             <li><strong>Playable:</strong> Game loads and is playable from a different device/browser.</li>
             <li><strong>Portfolio linked:</strong> Main portfolio page includes a link/card to the game project.</li>
             <li><strong>Test report:</strong> Evidence of testing on another device (screenshot, description).</li>
@@ -463,7 +471,7 @@
         <div class="card sticky">
           <h3>Watch Out For</h3>
           <ul>
-            <li><strong>Game doesn't load in the iframe.</strong> Check that the GDevelop export folder path is correct. If hosted at /projects/boundless/game/, the iframe src should be "./game/" (relative path).</li>
+            <li><strong>Game doesn't load in the iframe.</strong> Check that the GDevelop export folder path is correct. If hosted at /boundless/game/, the iframe src should be "./game/" (relative path).</li>
             <li><strong>404 errors on images or files.</strong> Verify file names match exactly (case-sensitive on GitHub). A file named "Hero.jpg" won't load if you reference "hero.jpg".</li>
             <li><strong>Slow game load.</strong> GDevelop exports can be large. Give it 5–10 seconds to load assets. If it times out, optimize images in your game project and re-export.</li>
             <li><strong>Game works locally but not on GitHub.</strong> Often a relative path issue. Double-check folder structure and update src/href attributes.</li>
@@ -478,7 +486,7 @@
             <li><strong>Embed a YouTube trailer:</strong> <code>&lt;iframe width="100%" height="400" src="https://www.youtube.com/embed/VIDEO_ID" title="Trailer"&gt;&lt;/iframe&gt;</code></li>
             <li><strong>Embed your GDevelop game:</strong> <code>&lt;iframe class="game-embed" src="./game/" title="Game"&gt;&lt;/iframe&gt;</code></li>
             <li><strong>Image with alt text:</strong> <code>&lt;img src="screenshot.jpg" alt="Gameplay showing the boss fight"&gt;</code></li>
-            <li><strong>Open Graph meta tag (for social sharing):</strong> <code>&lt;meta property="og:image" content="https://username.github.io/projects/boundless/hero.jpg"&gt;</code></li>
+            <li><strong>Open Graph meta tag (for social sharing):</strong> <code>&lt;meta property="og:image" content="https://username.github.io/boundless/hero.jpg"&gt;</code></li>
           </ul>
         </div>
 
