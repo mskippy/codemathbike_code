@@ -118,6 +118,7 @@
           <h2>Practice 4: Draw with the Arrow Keys</h2>
           <p><strong>Goal:</strong> The arrow keys move a pen that draws a line. Pressing <strong>c</strong> clears the drawing.</p>
           <p><strong>Predict:</strong> Why do we need one <code>def</code> for each key?</p>
+          <p><strong>Note:</strong> When you run the whole file, <code>turtle.clearscreen()</code> removes the earlier shapes, so only the keyboard drawing is on the screen. The window is cleared, not replaced with a new one.</p>
 
           <h3>Mini Lesson: Functions with <code>def</code></h3>
           <p>A <strong>function</strong> is a named set of instructions. You write it once with <code>def</code>, then run it whenever you need it. Read this example and predict what it prints:</p>
@@ -138,8 +139,9 @@ wave()</code></pre>
 
           <h3>Steps</h3>
           <ol>
-            <li><strong>Create the brush.</strong> Under <code># Practice 4</code>, type this:
-              <pre><code>brush = turtle.Turtle()
+            <li><strong>Clear the window and create the brush.</strong> Under <code># Practice 4</code>, type this. The first line clears the drawings from Practices 1 to 3, so the keyboard drawing starts on a clean screen:
+              <pre><code>turtle.clearscreen()
+brush = turtle.Turtle()
 brush.speed(0)
 brush.pendown()</code></pre>
             </li>
