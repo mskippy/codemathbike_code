@@ -227,20 +227,29 @@ username.github.io-main/<br>
               <p style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-size: 0.9rem;"><strong>Common issue:</strong> The game doesn't load or runs slowly. Try: (1) wait 5–10 seconds for assets to load, (2) check your browser's console for errors (F12 → Console tab), (3) try a different browser.</p>
             </li>
 
-            <li><strong>Organize the files.</strong> Your game folder should look like this:
-              <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
-game/<br>
-├── index.html<br>
-├── game.js<br>
-├── assets/<br>
-│   ├── images/<br>
-│   └── audio/<br>
-└── (other GDevelop-generated files)<br>
-              </div>
-              <p><span class="checkpoint">🟢 Your game folder is inside your_game. Ready to upload.</span></p>
+            <li><strong>Upload the game, batch 1: index.html.</strong> Upload right away, straight after the export.
+              <ul>
+                <li>On github.com, open your repo, click <strong>Add file → Create new file</strong>, and type <code>your_game/game/index.html</code> as the file name. GitHub creates the <code>game</code> folder for you.</li>
+                <li>Open the exported <code>index.html</code> in your editor, copy everything, and paste it into the big box on GitHub.</li>
+                <li>Under <strong>Commit changes</strong>, type <code>Ship: add your_game game index</code>, choose <strong>Commit directly to the main branch</strong>, then click <strong>Commit changes</strong>.</li>
+              </ul>
             </li>
 
-            <li><strong>Add your game to your My Work page.</strong> Open <code>work.html</code> in the top folder (<code>username.github.io-main</code>), not the one in your project folder. In the project grid, add a card that links to your game page, like this:
+            <li><strong>Upload the game, batch 2: everything else.</strong>
+              <ul>
+                <li>Open <strong>your_game → game</strong> on GitHub, click <strong>Add file → Upload files</strong>, and drag in every file from your exported <code>game</code> folder, except <code>index.html</code>. Don't drag the subfolders yet. Chrome or Edge works best. If you have more than 100 files, upload them in two batches.</li>
+                <li>Under <strong>Commit changes</strong>, type <code>Ship: add your_game game files</code>, choose <strong>Commit directly to the main branch</strong>, then click <strong>Commit changes</strong>.</li>
+              </ul>
+            </li>
+
+            <li><strong>Upload the subfolders.</strong> Once the <code>game</code> folder exists, this is a simple drag.
+              <ul>
+                <li>On GitHub, open <strong>your_game → game</strong>, click <strong>Add file → Upload files</strong>, and drag in each subfolder from your exported <code>game</code> folder (such as <code>assets</code>). Drag the whole subfolder, not its contents.</li>
+                <li>Under <strong>Commit changes</strong>, type <code>Ship: add your_game subfolders</code>, choose <strong>Commit directly to the main branch</strong>, then click <strong>Commit changes</strong>.</li>
+              </ul>
+            </li>
+
+            <li><strong>Add your game to My Work.</strong> Open <code>work.html</code> in the top folder (<code>username.github.io-main</code>), not the one inside your_game. In the project grid, add a card that links to your game, like this:
               <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
 &lt;a href="boundless/" style="text-decoration: none; color: inherit;"&gt;<br>
 &nbsp;&nbsp;&lt;section class="card"&gt;<br>
@@ -250,17 +259,9 @@ game/<br>
 &nbsp;&nbsp;&lt;/section&gt;<br>
 &lt;/a&gt;
               </div>
-            </li>
-
-            <li><strong>Upload the game and your My Work page.</strong>
-              <ul>
-                <li><strong>Create the game folder.</strong> On github.com, open <strong>your_game</strong>, click <strong>Add file → Create new file</strong>, and type <code>game/placeholder.txt</code> as the file name. Leave it empty and click <strong>Commit changes</strong>. This creates the <code>game</code> folder.</li>
-                <li><strong>Upload the game files.</strong> Open the <code>game</code> folder on GitHub, click <strong>Add file → Upload files</strong>, and drag the <strong>contents</strong> of your exported game folder into the box (not the folder itself). Chrome or Edge works best. If you have more than 100 files, upload them in two batches.</li>
-                <li>Under <strong>Commit changes</strong>, type <code>Ship: add your_game game files</code>, choose <strong>Commit directly to the main branch</strong>, then click <strong>Commit changes</strong>.</li>
-                <li><strong>Check subfolders.</strong> If your export has subfolders, create each one the same way (for example <code>game/assets/placeholder.txt</code>), open it, and upload its files into it.</li>
-                <li><strong>Link your game from My Work.</strong> Open <code>work.html</code> (already at the top level of your repo) and edit it to add your card. Commit with <code>Ship: link your_game from My Work</code>, then wait 1–2 minutes for GitHub Pages to update.</li>
-              </ul>
-            </li>
+            
+<p>On GitHub, open <code>work.html</code>, click the pencil icon, paste the card into the project grid, then commit with <code>Ship: link your_game from My Work</code>. Wait 1–2 minutes for GitHub Pages to update.</p>
+</li>
 
             <li><strong>Test the live URLs.</strong>
               <ul>
