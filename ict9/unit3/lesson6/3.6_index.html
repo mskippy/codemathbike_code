@@ -103,111 +103,16 @@
 
             <li><strong>Create the HTML file.</strong> In your game folder from Task 1 (<code>boundless</code>, for example), create a file named <code>index.html</code>. Your <code>game</code> folder is already there:
               <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
-                username.github.io-main/<br>
-                ├── work.html<br>
-                └── boundless/<br>
-                    ├── index.html<br>
-                    ├── hero.jpg<br>
-                    └── game/ (your GDevelop export, renamed)
+username.github.io-main/<br>
+├── work.html<br>
+└── boundless/<br>
+&nbsp;&nbsp;&nbsp;&nbsp;├── index.html<br>
+&nbsp;&nbsp;&nbsp;&nbsp;├── hero.jpg<br>
+&nbsp;&nbsp;&nbsp;&nbsp;└── game/ (your GDevelop export, renamed)
               </div>
             </li>
 
-            <li><strong>Write the project page.</strong> <a href="project-page-template.html" download>Download the project page template</a>, or copy the code below. Save it as a new file named <code>index.html</code> in your game folder. It replaces the empty file from step 2.
-              <pre style="background: #f5f5f5; padding: 1rem; border-left: 3px solid #666; overflow-x: auto; font-size: 0.8rem;"><code>&lt;!DOCTYPE html&gt;
-&lt;html lang="en"&gt;
-&lt;head&gt;
-  &lt;meta charset="UTF-8"&gt;
-  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
-  &lt;!-- TEMPLATE: copy this file to your_game/index.html, then replace every YOUR_GAME and [Your name] --&gt;
-  &lt;title&gt;YOUR_GAME - [Your name]&lt;/title&gt;
-  &lt;meta name="description" content="One sentence about your game."&gt;
-  &lt;!-- This path works once the file is in your_game/ --&gt;
-  &lt;link rel="stylesheet" href="../css/style.css"&gt;
-  &lt;style&gt;
-    /* Project page additions. Students can change these or delete them. */
-    main img { max-width: 100%; border-radius: 12px; border: none; }
-    .game-embed {
-      width: 100%;
-      height: auto;
-      aspect-ratio: 1820 / 1024;   /* change to your game's width / height */
-      min-height: 300px;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      background: var(--card);
-    }
-    .button {
-      display: inline-block;
-      font-family: var(--mono);
-      font-weight: bold;
-      background: var(--accent);
-      color: var(--on-accent);
-      padding: 10px 18px;
-      border-radius: 8px;
-      text-decoration: none;
-      margin-right: 8px;
-    }
-  &lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
-  &lt;input type="checkbox" id="dark-mode-toggle"&gt;
-  &lt;label for="dark-mode-toggle"&gt;🌙 Dark mode&lt;/label&gt;
-
-  &lt;header&gt;
-    &lt;h1&gt;YOUR_GAME&lt;/h1&gt;
-    &lt;nav&gt;
-      &lt;a href="../index.html"&gt;Home&lt;/a&gt;
-      &lt;a href="../about.html"&gt;About Me&lt;/a&gt;
-      &lt;a href="../work.html" aria-current="page"&gt;My Work&lt;/a&gt;
-    &lt;/nav&gt;
-  &lt;/header&gt;
-
-  &lt;main&gt;
-    &lt;section class="card"&gt;
-      &lt;h2&gt;About&lt;/h2&gt;
-      &lt;p&gt;Two or three sentences: what the game is about, what the player does, and what makes it fun.&lt;/p&gt;
-    &lt;/section&gt;
-
-    &lt;section class="card"&gt;
-      &lt;h2&gt;Team Credits&lt;/h2&gt;
-      &lt;ul&gt;
-        &lt;li&gt;Designer: [name]&lt;/li&gt;
-        &lt;li&gt;Programmer: [name]&lt;/li&gt;
-        &lt;li&gt;Art: [name or credit the asset pack]&lt;/li&gt;
-      &lt;/ul&gt;
-    &lt;/section&gt;
-
-    &lt;section class="card"&gt;
-      &lt;h2&gt;Gameplay&lt;/h2&gt;
-      &lt;!-- Add 3 to 5 screenshots from your game:
-      &lt;img src="screenshot1.png" alt="Describe what is happening in the screenshot"&gt; --&gt;
-      &lt;p class="hint"&gt;Screenshots coming soon.&lt;/p&gt;
-    &lt;/section&gt;
-
-    &lt;section class="card"&gt;
-      &lt;h2&gt;Trailer&lt;/h2&gt;
-      &lt;!-- Add your trailer here. For a YouTube trailer, use the embed link:
-      &lt;iframe width="100%" height="400" src="https://www.youtube.com/embed/VIDEO_ID" title="YOUR_GAME trailer"&gt;&lt;/iframe&gt; --&gt;
-      &lt;p class="hint"&gt;Trailer coming soon.&lt;/p&gt;
-    &lt;/section&gt;
-
-    &lt;section class="card"&gt;
-      &lt;h2&gt;Play now&lt;/h2&gt;
-      &lt;iframe class="game-embed" src="./game/" title="YOUR_GAME game" allowfullscreen&gt;&lt;/iframe&gt;
-      &lt;p&gt;
-        &lt;a class="button" href="./game/" target="_blank"&gt;Play in a new tab&lt;/a&gt;
-        &lt;a class="button" href="./game.zip" download&gt;Download (ZIP)&lt;/a&gt;
-      &lt;/p&gt;
-    &lt;/section&gt;
-
-    &lt;p&gt;&lt;a href="../work.html"&gt;← Back to My Work&lt;/a&gt;&lt;/p&gt;
-  &lt;/main&gt;
-
-  &lt;footer&gt;
-    &lt;p&gt;© 2026 [Your name] · Built with HTML, CSS &amp;amp; JS&lt;/p&gt;
-  &lt;/footer&gt;
-&lt;/body&gt;
-&lt;/html&gt;
-</code></pre>
+            <li><strong>Write the project page.</strong> <a href="project-page-template.html" download>Download the project page template</a>. Open it in your editor and save it as <code>index.html</code> in your game folder, replacing the empty file from step 2.
               <ul>
                 <li>Replace every <code>YOUR_GAME</code> and <code>[Your name]</code> with your own text.</li>
                 <li>The line <code>href="../css/style.css"</code> connects your page to your site's style. Keep it.</li>
@@ -324,13 +229,13 @@
 
             <li><strong>Organize the files.</strong> Your game folder should look like this:
               <div style="background: #f5f5f5; padding: 0.75rem; border-left: 3px solid #666; margin: 0.75rem 0; font-family: monospace; font-size: 0.85rem;">
-                game/<br>
-                ├── index.html<br>
-                ├── game.js<br>
-                ├── assets/<br>
-                │   ├── images/<br>
-                │   └── audio/<br>
-                └── (other GDevelop-generated files)<br>
+game/<br>
+├── index.html<br>
+├── game.js<br>
+├── assets/<br>
+│   ├── images/<br>
+│   └── audio/<br>
+└── (other GDevelop-generated files)<br>
               </div>
               <p><span class="checkpoint">🟢 Your game folder is inside your_game. Ready to upload.</span></p>
             </li>
