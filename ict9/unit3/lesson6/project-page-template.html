@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TEMPLATE: copy this file to projects/your_game/index.html, then replace every YOUR_GAME and [Your name] -->
+  <title>YOUR_GAME - [Your name]</title>
+  <meta name="description" content="One sentence about your game.">
+  <!-- This path works once the file is in projects/your_game/ -->
+  <link rel="stylesheet" href="../../css/style.css">
+  <style>
+    /* Project page additions. Students can change these or delete them. */
+    main img { max-width: 100%; border-radius: 12px; border: none; }
+    .game-embed {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1820 / 1024;   /* change to your game's width / height */
+      min-height: 300px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--card);
+    }
+    .button {
+      display: inline-block;
+      font-family: var(--mono);
+      font-weight: bold;
+      background: var(--accent);
+      color: var(--on-accent);
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body>
+  <input type="checkbox" id="dark-mode-toggle">
+  <label for="dark-mode-toggle">🌙 Dark mode</label>
+
+  <header>
+    <h1>YOUR_GAME</h1>
+    <nav>
+      <a href="../../index.html">Home</a>
+      <a href="../../about.html">About Me</a>
+      <a href="../../work.html" aria-current="page">My Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>About</h2>
+      <p>Two or three sentences: what the game is about, what the player does, and what makes it fun.</p>
+    </section>
+
+    <section class="card">
+      <h2>Team Credits</h2>
+      <ul>
+        <li>Designer: [name]</li>
+        <li>Programmer: [name]</li>
+        <li>Art: [name or credit the asset pack]</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Gameplay</h2>
+      <!-- Add 3 to 5 screenshots from your game:
+      <img src="screenshot1.png" alt="Describe what is happening in the screenshot"> -->
+      <p class="hint">Screenshots coming soon.</p>
+    </section>
+
+    <section class="card">
+      <h2>Trailer</h2>
+      <!-- Add your trailer here. For a YouTube trailer, use the embed link:
+      <iframe width="100%" height="400" src="https://www.youtube.com/embed/VIDEO_ID" title="YOUR_GAME trailer"></iframe> -->
+      <p class="hint">Trailer coming soon.</p>
+    </section>
+
+    <section class="card">
+      <h2>Play now</h2>
+      <iframe class="game-embed" src="./game/" title="YOUR_GAME game" allowfullscreen></iframe>
+      <p>
+        <a class="button" href="./game/" target="_blank">Play in a new tab</a>
+        <a class="button" href="./game.zip" download>Download (ZIP)</a>
+      </p>
+    </section>
+
+    <p><a href="../../work.html">← Back to My Work</a></p>
+  </main>
+
+  <footer>
+    <p>© 2026 [Your name] · Built with HTML, CSS &amp; JS</p>
+  </footer>
+</body>
+</html>
