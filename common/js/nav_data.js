@@ -106,11 +106,14 @@ window.NAV_DATA = {
           }
         },
         unit4: {
-          title: "U4 Innovation Lab",
+          title: "U4 Intro to Python",
           href: "/ict9/unit4/index.html",
           pages: {
-            lesson1: { title: "4.1",     href: "" },
-            lesson2: { title: "4.2",     href: "" }
+            lesson1: { title: "4.1 Hello, Python!", href: "/ict9/unit4/lesson1/4.1_index.html" },
+            lesson2: { title: "4.2 Asking and Deciding", href: "/ict9/unit4/lesson2/4.2_index.html" },
+            lesson3: { title: "4.3 Loops", href: "/ict9/unit4/lesson3/4.3_index.html" },
+            lesson4: { title: "4.4 Lists and While", href: "/ict9/unit4/lesson4/4.4_index.html" },
+            lesson5: { title: "4.5 Project A", href: "/ict9/unit4/lesson5/4.5_index.html" }
           }
         }
       }
