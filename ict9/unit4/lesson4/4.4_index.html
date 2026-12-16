@@ -1,0 +1,128 @@
+<!-- v1 – Dec 2026 -->
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ICT 9 • Unit 4 • Lesson 4.4 — Lists and While Loops</title>
+    <link rel="stylesheet" href="/common/css/base.css">
+    <script src="/common/js/nav_data.js" defer></script>
+    <script src="/common/js/utils.js" defer></script>
+    <script src="/common/js/inject_partials.js" defer></script>
+    <script src="/common/js/nav_systems.js" defer></script>
+    <script src="/common/js/main.js" defer></script>
+  </head>
+
+  <body data-course="ict9" data-unit="unit4">
+    <header id="site-header" data-partial="/common/partials/header.html"></header>
+
+    <div class="page-wrap">
+      <aside id="sidebar" aria-label="Course navigation"></aside>
+
+      <main id="content" role="main" data-page-title="ICT 9 • Unit 4 • Lesson 4.4 — Lists and While Loops">
+
+        <section class="card">
+          <h1>4.4 Lists and While Loops</h1>
+          <p>You'll store many values in one list, loop through it, and repeat code while a condition is True.</p>
+        </section>
+
+        <section class="card">
+          <h2>Find Your Spot</h2>
+          <ul class="list-tight">
+            <li><a href="#notebook">Step 1: Open the notebook</a></li>
+            <li><a href="#work">Step 2: Work through the notebook</a></li>
+            <li><a href="#done">Step 3: Finish and check</a></li>
+          </ul>
+        </section>
+
+        <section class="card" id="notebook">
+          <div class="task-heading">
+            <span class="pill pill-green">Green</span>
+            <h2>Step 1: Open the notebook</h2>
+          </div>
+          <ol class="list-tight">
+            <li>Download the notebook below and save it in <strong>H:\ICT9\Python</strong>.</li>
+            <li>In VS Code, open the file from the Explorer panel.</li>
+            <li>Run the cells in order, from the top. If you see <strong>Select Kernel</strong>, choose <strong>Python 3</strong>.</li>
+          </ol>
+          <a href="/ict9/unit4/lesson4/downloads/Lesson4_Lists_While_student.ipynb" class="btn btn-download">Download: Lesson 4.4 notebook</a>
+        </section>
+
+        <section class="card" id="work">
+          <div class="task-heading">
+            <span class="pill pill-green">Green</span>
+            <h2>Step 2: Work through the notebook</h2>
+          </div>
+          <ol class="list-tight">
+            <li><strong>Example 1: Lists</strong>: a list holds several values in order. The first index is 0.</li>
+            <li><strong>Practice 1: Game ideas list</strong>: make a list, print it with a for loop, then add an item with <code>append()</code>.</li>
+            <li><strong>Example 2: while loops</strong>: repeat while a condition is True. Something inside the loop must eventually make it False.</li>
+            <li><strong>Practice 2: Lives counter</strong>: a while loop that counts lives down to 0, then prints Game over.</li>
+            <li><strong>Example 3: Keep asking</strong>: a loop that repeats until the player types yes.</li>
+            <li><strong>Practice 3: Check a name</strong>: keep asking until the name is 2 to 10 letters long.</li>
+          </ol>
+          <div class="lesson-note">
+            <strong>Predict first.</strong> Write what you think will happen in a markdown cell before you run each example. Then compare.
+          </div>
+
+          <div class="checkpoint">
+            <div class="checkpoint-row is-green">
+              <span class="checkpoint-icon">🟢</span>
+              <span><span class="checkpoint-label">Green:</span> your name check keeps asking until the name is 2 to 10 letters.</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" id="done">
+          <div class="task-heading">
+            <span class="pill pill-blue">Blue</span>
+            <h2>Step 3: Finish and check</h2>
+          </div>
+          <p>When every practice runs, you're done. Next up is 4.5, Project A.</p>
+          <div class="gotcha">
+            <strong>Watch out for:</strong> a <code>while</code> loop that never becomes False freezes the cell. Press the square <strong>Interrupt</strong> button at the top of the notebook, then fix the condition. List positions start at 0.
+          </div>
+          <div class="lesson-note">
+            <strong>Level up:</strong> use <code>break</code> inside a <code>while True:</code> loop to stop when the player types quit.
+          </div>
+        </section>
+
+        <!-- RIGHT RAIL -->
+      </main>
+
+      <aside id="right-rail" aria-label="Resources">
+        <div class="card">
+          <strong>Before you open a notebook</strong>
+          <ul class="list-tight">
+            <li><strong>Open the folder:</strong> File → Open Folder → H:\ICT9\Python</li>
+            <li><strong>Turn on Auto Save:</strong> File → Auto Save</li>
+            <li><strong>Install the kernel:</strong> wait for it on the first run. If you see Select Kernel, choose Python 3.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <strong>Success criteria</strong>
+          <ul class="list-tight">
+            <li>Lists print and <code>append()</code> adds to them</li>
+            <li>Your lives counter stops at 0</li>
+            <li>Your name check loop stops when the name is valid</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <strong>Downloads</strong>
+          <ul class="list-tight">
+            <li><a href="/ict9/unit4/lesson4/downloads/Lesson4_Lists_While_student.ipynb">Lesson 4.4 notebook</a></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <strong>Next up</strong>
+          <p class="muted">4.5 Project A</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer id="site-footer" data-partial="/common/partials/footer.html"></footer>
+  </body>
+</html>

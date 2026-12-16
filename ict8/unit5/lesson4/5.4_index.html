@@ -1,0 +1,211 @@
+<!-- ICT 8 • Unit 5 • 5.4 -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ICT 8 • 5.4 Movement with Turtle</title>
+    <link rel="stylesheet" href="/common/css/base.css">
+    <script src="/common/js/nav_data.js" defer></script>
+    <script src="/common/js/utils.js" defer></script>
+    <script src="/common/js/inject_partials.js" defer></script>
+    <script src="/common/js/nav_systems.js" defer></script>
+    <script src="/common/js/main.js" defer></script>
+  </head>
+
+  <body data-course="ict8">
+    <header id="site-header" data-partial="/common/partials/header.html"></header>
+
+    <div class="page-wrap">
+      <aside id="sidebar" aria-label="Course navigation"></aside>
+
+      <main id="content" role="main" data-page-title="ICT 8 • Unit 5 • Lesson 5.4">
+
+        <section class="card">
+          <h1>5.4 &mdash; Movement with Turtle</h1>
+          <p>You'll draw shapes by giving a turtle instructions, then move a turtle with the arrow keys. This is where your code starts to appear on screen as something you can play.</p>
+        </section>
+
+        <section class="card">
+          <h2>How This Lesson Works</h2>
+          <ul>
+            <li>Read each practice card. Predict what the code will do, then write your prediction first.</li>
+            <li>Follow the <strong>numbered steps</strong> and type the code yourself. Copy only the code blocks that are marked as copy.</li>
+            <li>All of your code goes in <strong>one Python file</strong> called <code>turtle_practice.py</code>.</li>
+            <li>Write <code>turtle.done()</code> <strong>only once</strong>, at the very bottom of the file. Every time you run the file, all of your drawings appear together. Seeing them repeat is fine. It means your pen moved the way the steps describe.</li>
+            <li>Stuck? Use the checklist at the bottom of this page.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Turtle Basics</h2>
+          <ul>
+            <li><code>forward(100)</code> moves the turtle 100 steps forward and draws a line.</li>
+            <li><code>left(90)</code> and <code>right(90)</code> turn the turtle.</li>
+            <li><code>penup()</code> lifts the pen, so moving doesn't draw. <code>pendown()</code> puts it back.</li>
+            <li><code>goto(x, y)</code> moves the turtle to a spot. The centre of the screen is <code>(0, 0)</code>.</li>
+            <li><code>color("blue")</code> and <code>pensize(5)</code> change how the line looks.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Set Up: Get Your Practice File</h2>
+          <ol>
+            <li>Download <a href="/ict8/unit5/lesson4/turtle_practice_template.py" download><strong>turtle_practice_template.py</strong></a>.</li>
+            <li>Save it in your <code>Coding</code> folder and rename it <code>turtle_practice.py</code>. (See <a href="/ict8/unit5/lesson0/5.0_index.html">5.0 Set Up Your Computer</a> if you need help.)</li>
+            <li>Open it in VS Code. It has a comment for each practice. Type your code below the matching comment.</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Example First: Draw a Square</h2>
+          <p>Your file already has a square in it, so you don't need to type anything yet. This example shows you how a loop and a turtle work together.</p>
+          <ol>
+            <li>Open <code>turtle_practice.py</code> and click <strong>Run Python File in Terminal</strong>.</li>
+            <li>A turtle window opens and draws a square. <strong>Close the window</strong> when you have finished looking.</li>
+            <li>Read the comment at the end of each line. Line 1 creates the turtle. Line 2 repeats the next two lines four times. Lines 3 and 4 move and turn the turtle.</li>
+            <li><strong>Predict, then test:</strong> change <code>100</code> to <code>50</code>, then run the file again. What changes? Then change <code>range(4)</code> to <code>range(3)</code>. What shape do you get?</li>
+            <li>Change the numbers back to <code>100</code> and <code>range(4)</code> before you start the practices. Leave the example in your file.</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Practice 1: Draw a Triangle</h2>
+          <p><strong>Goal:</strong> Draw a triangle with sides of 120 steps.</p>
+          <p><strong>Predict:</strong> How many times will the loop run? What angle does the turtle turn each time?</p>
+          <ol>
+            <li>Under <code># Practice 1</code>, create a turtle called <code>tri_pen</code>:
+              <pre><code>tri_pen = turtle.Turtle()</code></pre>
+            </li>
+            <li>Move it to a new spot. Use <code>penup()</code>, then <code>goto(-200, -100)</code>, then <code>pendown()</code>, all on <code>tri_pen</code>.</li>
+            <li>Write a <code>for</code> loop with <code>range(3)</code>. Use the variable name <code>side</code>.</li>
+            <li>Inside the loop, move <code>tri_pen.forward(120)</code>, then turn <code>tri_pen.left(120)</code>.</li>
+            <li>Save, run the file, and check. Does the triangle close up at the start?</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Practice 2: Draw a Rectangle</h2>
+          <p><strong>Goal:</strong> Draw a rectangle that is 100 steps wide and 50 steps tall.</p>
+          <p><strong>Predict:</strong> The rectangle has four corners. Which sides are long and which are short?</p>
+          <ol>
+            <li>Under <code># Practice 2</code>, create a turtle called <code>rect_pen</code>:
+              <pre><code>rect_pen = turtle.Turtle()</code></pre>
+            </li>
+            <li>Move it to <code>goto(50, -100)</code>, lifting the pen first with <code>penup()</code> and putting it down with <code>pendown()</code>.</li>
+            <li>Write a <code>for</code> loop with <code>range(2)</code>. Use the variable name <code>side</code>.</li>
+            <li>Inside the loop, move <code>rect_pen.forward(100)</code>, turn <code>rect_pen.left(90)</code>, move <code>rect_pen.forward(50)</code>, then turn <code>rect_pen.left(90)</code>.</li>
+            <li>Save and run the file. Is the rectangle wider than it is tall?</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Practice 3: Draw a Thick Blue Star</h2>
+          <p><strong>Goal:</strong> Draw a five-point star in blue with thick lines.</p>
+          <p><strong>Predict:</strong> A five-point star turns more than a right angle each time. What do you think the turn is?</p>
+          <ol>
+            <li>Under <code># Practice 3</code>, create a turtle called <code>star_pen</code>:
+              <pre><code>star_pen = turtle.Turtle()</code></pre>
+            </li>
+            <li>Set the colour and thickness: <code>star_pen.color("blue")</code>, then <code>star_pen.pensize(5)</code>.</li>
+            <li>Move it to <code>goto(150, 0)</code>, lifting the pen first with <code>penup()</code> and putting it down with <code>pendown()</code>.</li>
+            <li>Write a <code>for</code> loop with <code>range(5)</code>. Use the variable name <code>point</code>.</li>
+            <li>Inside the loop, move <code>star_pen.forward(150)</code>, then turn <code>star_pen.right(144)</code>.</li>
+            <li>Save and run the file. Does the star have five points?</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Practice 4: Draw with the Arrow Keys</h2>
+          <p><strong>Goal:</strong> The arrow keys move a pen that draws a line. Pressing <strong>c</strong> clears the drawing.</p>
+          <p><strong>Predict:</strong> Why do we need one <code>def</code> for each key?</p>
+          <p><strong>Note:</strong> When you run the whole file, <code>turtle.clearscreen()</code> removes the earlier shapes, so only the keyboard drawing is on the screen. The window is cleared, not replaced with a new one.</p>
+
+          <h3>Mini Lesson: Functions with <code>def</code></h3>
+          <p>A <strong>function</strong> is a named set of instructions. You write it once with <code>def</code>, then run it whenever you need it. Read this example and predict what it prints:</p>
+          <pre><code>def wave():
+    print("Hi!")
+    print("Bye!")
+
+wave()
+wave()</code></pre>
+          <ul>
+            <li>The <code>def</code> line names the function, has round brackets, and ends with a colon.</li>
+            <li>The indented lines are the instructions. They do <strong>not</strong> run when you define the function.</li>
+            <li>The line <code>wave()</code> <strong>calls</strong> the function, so the instructions run.</li>
+          </ul>
+
+          <h3>How the Keys Use Your Functions</h3>
+          <p>You will <strong>not</strong> call <code>draw_up()</code> yourself. Instead, you tell the screen which function to run for each key. When the key is pressed, Python runs that function. Note that the key link has <strong>no brackets</strong> after the function name.</p>
+
+          <h3>Steps</h3>
+          <ol>
+            <li><strong>Clear the window and create the brush.</strong> Under <code># Practice 4</code>, type this. The first line clears the drawings from Practices 1 to 3, so the keyboard drawing starts on a clean screen:
+              <pre><code>turtle.clearscreen()
+brush = turtle.Turtle()
+brush.speed(0)
+brush.pendown()</code></pre>
+            </li>
+            <li><strong>Write the four movement functions.</strong> Each one starts at the left edge of the file. The lines inside it are indented four spaces. Copy <code>draw_up</code> first, then check your indentation:
+              <pre><code>def draw_up():
+    brush.setheading(90)
+    brush.forward(20)</code></pre>
+            </li>
+            <li>Write <code>draw_down</code> the same way, using <code>brush.setheading(270)</code>. Write <code>draw_left</code> with <code>brush.setheading(180)</code>, and <code>draw_right</code> with <code>brush.setheading(0)</code>. Each one still needs <code>brush.forward(20)</code>.</li>
+            <li><strong>Write the clear function.</strong> Write a <code>def</code> called <code>clear_drawing</code>. Inside it, type <code>brush.clear()</code>.</li>
+            <li><strong>Set up the keyboard.</strong> Below your functions, still under <code># Practice 4</code>, type this:
+              <pre><code>screen = turtle.Screen()
+screen.listen()</code></pre>
+            </li>
+            <li><strong>Link each key to its function.</strong> Type all five lines below the code from step 5:
+              <pre><code>screen.onkey(draw_up, "Up")
+screen.onkey(draw_down, "Down")
+screen.onkey(draw_left, "Left")
+screen.onkey(draw_right, "Right")
+screen.onkey(clear_drawing, "c")</code></pre>
+            </li>
+            <li><strong>Check the bottom of the file.</strong> The <code>turtle.done()</code> line should be the last line. Do not write any other <code>turtle.done()</code>.</li>
+            <li><strong>Save and run the file.</strong> Click the turtle window, then press the arrow keys and the <strong>c</strong> key. If nothing happens when you press a key, check that you clicked the window first.</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Level Up: Colour Keys</h2>
+          <p><strong>Goal:</strong> Press <strong>r</strong> to change the brush to red, and <strong>b</strong> to change it to blue.</p>
+          <ol>
+            <li>Under <code># Level Up</code>, write a <code>def</code> called <code>make_red</code> that changes the brush colour:
+              <pre><code>def make_red():
+    brush.color("red")</code></pre>
+            </li>
+            <li>Write a <code>def</code> called <code>make_blue</code> that runs <code>brush.color("blue")</code>.</li>
+            <li>Under <code># Level Up</code>, link the keys: <code>screen.onkey(make_red, "r")</code> and <code>screen.onkey(make_blue, "b")</code>. These lines go after your functions and above <code>turtle.done()</code>.</li>
+            <li>Save and run the file. Draw a line, press <strong>r</strong>, then draw again. What changes?</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Stuck?</h2>
+          <ol>
+            <li>Read the <strong>last line</strong> of the error message in the Terminal panel at the bottom of VS Code. It names the problem.</li>
+            <li>Check your <strong>spelling and brackets</strong>. Turtle commands use round brackets, for example <code>forward(120)</code>.</li>
+            <li>Check the <strong>indentation</strong>. Code inside a <code>def</code> or a <code>for</code> loop must be indented.</li>
+            <li>If the turtle window freezes, close it, then run the file again.</li>
+            <li>If you see <code>turtle.done()</code> under more than one practice, delete the extra ones. Keep only the one at the bottom of the file.</li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Next</h2>
+          <p>Go to <a href="/ict8/unit5/lesson5/5.5_index.html">5.5 Unit Project: Treasure Hunt</a></p>
+        </section>
+      </main>
+
+      <aside id="right-rail" aria-label="Resources">
+        <div class="card"><strong>Done when:</strong> the triangle, rectangle and star draw correctly, and the arrow keys move and draw the way the steps describe.</div>
+        <div class="card"><strong>File to save in Coding:</strong> <code>turtle_practice.py</code></div>
+        <div class="card"><a href="/ict8/unit5/index.html">&larr; Back to Unit 5</a></div>
+      </aside>
+    </div>
+
+    <footer id="site-footer" data-partial="/common/partials/footer.html"></footer>
+  </body>
+</html>

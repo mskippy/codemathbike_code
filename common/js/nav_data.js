@@ -3,7 +3,7 @@
    Folder naming assumed:
    /{course}/{unit}/{page}/index.html
    where course ∈ [ict8, ict9, dc1011],
-         unit   ∈ [unit1, unit2, unit3, unit4],
+         unit   ∈ [unit1, unit2, unit3, unit4, unit5],
          page   ∈ [lesson1, lesson2, topic1, …]
 */
 
@@ -51,6 +51,18 @@ window.NAV_DATA = {
             lesson2: { title: "All Done? Do This!",        href: "/ict8/unit4/u4_extension.html" },
             lesson3: { title: "Showcase Sites",            href: "/ict8/unit4/web_dev/master_index.html" }
           }
+        },
+        unit5: {
+          title: "U5 Intro to Python",
+          href: "/ict8/unit5/index.html",
+          pages: {
+            lesson0: { title: "5.0 Set Up VS Code",            href: "/ict8/unit5/lesson0/5.0_index.html" },
+            lesson1: { title: "5.1 Hello, Python!",            href: "/ict8/unit5/lesson1/5.1_index.html" },
+            lesson2: { title: "5.2 Asking and Deciding",       href: "/ict8/unit5/lesson2/5.2_index.html" },
+            lesson3: { title: "5.3 Loops",                     href: "/ict8/unit5/lesson3/5.3_index.html" },
+            lesson4: { title: "5.4 Movement with Turtle",      href: "/ict8/unit5/lesson4/5.4_index.html" },
+            lesson5: { title: "5.5 Unit Project: Treasure Hunt", href: "/ict8/unit5/lesson5/5.5_index.html" }
+          }
         }
       }
     },
@@ -94,11 +106,14 @@ window.NAV_DATA = {
           }
         },
         unit4: {
-          title: "U4 Innovation Lab",
+          title: "U4 Intro to Python",
           href: "/ict9/unit4/index.html",
           pages: {
-            lesson1: { title: "4.1",     href: "" },
-            lesson2: { title: "4.2",     href: "" }
+            lesson1: { title: "4.1 Hello, Python!", href: "/ict9/unit4/lesson1/4.1_index.html" },
+            lesson2: { title: "4.2 Asking and Deciding", href: "/ict9/unit4/lesson2/4.2_index.html" },
+            lesson3: { title: "4.3 Loops", href: "/ict9/unit4/lesson3/4.3_index.html" },
+            lesson4: { title: "4.4 Lists and While", href: "/ict9/unit4/lesson4/4.4_index.html" },
+            lesson5: { title: "4.5 Project A", href: "/ict9/unit4/lesson5/4.5_index.html" }
           }
         }
       }

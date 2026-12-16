@@ -1,0 +1,130 @@
+<!-- v1 – Dec 2026 -->
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>ICT 9 • Unit 4 • Lesson 4.3 — Loops</title>
+    <link rel="stylesheet" href="/common/css/base.css">
+    <script src="/common/js/nav_data.js" defer></script>
+    <script src="/common/js/utils.js" defer></script>
+    <script src="/common/js/inject_partials.js" defer></script>
+    <script src="/common/js/nav_systems.js" defer></script>
+    <script src="/common/js/main.js" defer></script>
+  </head>
+
+  <body data-course="ict9" data-unit="unit4">
+    <header id="site-header" data-partial="/common/partials/header.html"></header>
+
+    <div class="page-wrap">
+      <aside id="sidebar" aria-label="Course navigation"></aside>
+
+      <main id="content" role="main" data-page-title="ICT 9 • Unit 4 • Lesson 4.3 — Loops">
+
+        <section class="card">
+          <h1>4.3 Loops</h1>
+          <p>You'll repeat code with for loops, count with range(), and put one loop inside another.</p>
+        </section>
+
+        <section class="card">
+          <h2>Find Your Spot</h2>
+          <ul class="list-tight">
+            <li><a href="#notebook">Step 1: Open the notebook</a></li>
+            <li><a href="#work">Step 2: Work through the notebook</a></li>
+            <li><a href="#done">Step 3: Finish and check</a></li>
+          </ul>
+        </section>
+
+        <section class="card" id="notebook">
+          <div class="task-heading">
+            <span class="pill pill-green">Green</span>
+            <h2>Step 1: Open the notebook</h2>
+          </div>
+          <ol class="list-tight">
+            <li>Download the notebook below and save it in <strong>H:\ICT9\Python</strong>.</li>
+            <li>In VS Code, open the file from the Explorer panel.</li>
+            <li>Run the cells in order, from the top. If you see <strong>Select Kernel</strong>, choose <strong>Python 3</strong>.</li>
+          </ol>
+          <a href="/ict9/unit4/lesson3/downloads/Lesson3_Loops_student.ipynb" class="btn btn-download">Download: Lesson 4.3 notebook</a>
+        </section>
+
+        <section class="card" id="work">
+          <div class="task-heading">
+            <span class="pill pill-green">Green</span>
+            <h2>Step 2: Work through the notebook</h2>
+          </div>
+          <ol class="list-tight">
+            <li><strong>Example 1: range()</strong>: a for loop runs once for each number. <code>range(5)</code> stops before 5.</li>
+            <li><strong>Practice 1: Count by twos</strong>: use <code>range(start, stop, step)</code> to print the even numbers from 2 to 10.</li>
+            <li><strong>Example 2: A loop with an f-string</strong>: the loop variable changes each time round.</li>
+            <li><strong>Practice 2: Times table</strong>: ask for a number and print its times table from 1 to 10.</li>
+            <li><strong>Example 3: Nested loops</strong>: an inner loop runs all the way through for each step of the outer loop.</li>
+            <li><strong>Practice 3: Your badge pattern</strong>: print a grid of stars, then change it to a different shape.</li>
+          </ol>
+          <div class="lesson-note">
+            <strong>Predict first.</strong> Write what you think will happen in a markdown cell before you run each example. Then compare.
+          </div>
+          <div class="lesson-note">
+            <strong>Dig Lit: Reading an error message.</strong> The last line says what kind of error it is. The line number says where to look. Read the line above it too, because a missing bracket on one line often causes an error on the next.
+          </div>
+          <div class="checkpoint">
+            <div class="checkpoint-row is-green">
+              <span class="checkpoint-icon">🟢</span>
+              <span><span class="checkpoint-label">Green:</span> your times table prints correctly for a number you type in.</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" id="done">
+          <div class="task-heading">
+            <span class="pill pill-blue">Blue</span>
+            <h2>Step 3: Finish and check</h2>
+          </div>
+          <p>When every practice runs, you're done. Next class is 4.4, Lists and While Loops.</p>
+          <div class="gotcha">
+            <strong>Watch out for:</strong> <code>range(5)</code> stops at 4, not 5. The body of a loop must be indented. <code>end=" "</code> keeps the output on one line.
+          </div>
+          <div class="lesson-note">
+            <strong>Level up:</strong> print a countdown from 10 to 1 with <code>range(10, 0, -1)</code>.
+          </div>
+        </section>
+
+        <!-- RIGHT RAIL -->
+      </main>
+
+      <aside id="right-rail" aria-label="Resources">
+        <div class="card">
+          <strong>Before you open a notebook</strong>
+          <ul class="list-tight">
+            <li><strong>Open the folder:</strong> File → Open Folder → H:\ICT9\Python</li>
+            <li><strong>Turn on Auto Save:</strong> File → Auto Save</li>
+            <li><strong>Install the kernel:</strong> wait for it on the first run. If you see Select Kernel, choose Python 3.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <strong>Success criteria</strong>
+          <ul class="list-tight">
+            <li>Your times table prints for a number you type in</li>
+            <li>The nested loop grid has the right shape</li>
+            <li>You can read the last line of an error message</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <strong>Downloads</strong>
+          <ul class="list-tight">
+            <li><a href="/ict9/unit4/lesson3/downloads/Lesson3_Loops_student.ipynb">Lesson 4.3 notebook</a></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <strong>Next up</strong>
+          <p class="muted">4.4 Lists and While Loops</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer id="site-footer" data-partial="/common/partials/footer.html"></footer>
+  </body>
+</html>
